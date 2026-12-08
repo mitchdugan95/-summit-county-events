@@ -851,6 +851,69 @@
       "url": "https://www.steamboat.com/things-to-do/events/winterwondergrass",
       "source": "https://www.steamboat.com/things-to-do/events/winterwondergrass",
       "status": ""
+    },
+    {
+      "name": "Western BBQ - dinner, live music and line dancing",
+      "start": "2026-12-18T18:00",
+      "end": "2026-12-18T21:00",
+      "location": "Thunderhead Lodge",
+      "url": "https://www.steamboat.com/things-to-do/events/western-bbq",
+      "source": "https://www.steamboat.com/things-to-do/events/western-bbq",
+      "status": ""
+    },
+    {
+      "name": "Western BBQ - dinner, live music and line dancing",
+      "start": "2026-12-24T18:00",
+      "end": "2026-12-24T21:00",
+      "location": "Thunderhead Lodge",
+      "url": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-24",
+      "source": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-24",
+      "status": ""
+    },
+    {
+      "name": "Western BBQ - dinner, live music and line dancing",
+      "start": "2026-12-25T18:00",
+      "end": "2026-12-25T21:00",
+      "location": "Thunderhead Lodge",
+      "url": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-25",
+      "source": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-25",
+      "status": ""
+    },
+    {
+      "name": "Western BBQ - dinner, live music and line dancing",
+      "start": "2026-12-26T18:00",
+      "end": "2026-12-26T21:00",
+      "location": "Thunderhead Lodge",
+      "url": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-26",
+      "source": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-26",
+      "status": ""
+    },
+    {
+      "name": "Western BBQ - dinner, live music and line dancing",
+      "start": "2026-12-27T18:00",
+      "end": "2026-12-27T21:00",
+      "location": "Thunderhead Lodge",
+      "url": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-27",
+      "source": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-27",
+      "status": ""
+    },
+    {
+      "name": "Western BBQ - dinner, live music and line dancing",
+      "start": "2026-12-28T18:00",
+      "end": "2026-12-28T21:00",
+      "location": "Thunderhead Lodge",
+      "url": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-28",
+      "source": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-28",
+      "status": ""
+    },
+    {
+      "name": "Western BBQ - dinner, live music and line dancing",
+      "start": "2026-12-29T18:00",
+      "end": "2026-12-29T21:00",
+      "location": "Thunderhead Lodge",
+      "url": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-29",
+      "source": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-29",
+      "status": ""
     }
   ],
   "https://discovervail.com/events/": [
@@ -1079,6 +1142,15 @@
       "location": "Frisco, CO",
       "url": "https://www.townoffrisco.com/event/athletic-events/run-the-rockies-road-10k-half-marathon/",
       "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "When",
+      "start": "2026-12-31",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/copper-mountain-events/new-years-eve-at-copper-mountain/",
+      "source": "https://www.townoffrisco.com/event/copper-mountain-events/new-years-eve-at-copper-mountain/",
       "status": ""
     }
   ]
