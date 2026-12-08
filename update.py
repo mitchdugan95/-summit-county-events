@@ -5,6 +5,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 import xml.etree.ElementTree as ET
 from urllib.error import HTTPError
+from collections import defaultdict
 TZ=ZoneInfo('America/Denver'); TODAY=dt.datetime.now(TZ).date(); NOW=dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
 ROOT=Path(__file__).parent; UA='SummitCalendar/1.0 (public event calendar)'
 class Parser(HTMLParser):
@@ -61,8 +62,56 @@ class Links(HTMLParser):
   a=dict(a)
   if t in ('a','link') and a.get('href'):self.urls.append(a['href'])
 
+class Cards(HTMLParser):
+ def __init__(self):
+  super().__init__(); self.stack=[]; self.cards=[]
+ def handle_starttag(self,t,a):
+  a=dict(a); node={'tag':t,'attrs':a,'text':[],'head':[],'dates':[],'links':[]};
+  if t in ('br','img','input','meta','link','hr','source','wbr','area','base','embed','param','track','col'):return
+  self.stack.append(node)
+  if t=='time' and a.get('datetime'):
+   for n in self.stack:n['dates'].append(a['datetime'])
+  if t=='a' and a.get('href'):
+   for n in self.stack:n['links'].append(a['href'])
+ def handle_data(self,d):
+  for n in self.stack:n['text'].append(d)
+ def handle_endtag(self,t):
+  ix=next((i for i in range(len(self.stack)-1,-1,-1) if self.stack[i]['tag']==t),None)
+  if ix is None:return
+  n=self.stack[ix];self.stack=self.stack[:ix];txt=clean(' '.join(n['text']))
+  if t in ('h2','h3','h4','h5'):
+   for parent in self.stack:parent['head'].append(txt)
+  if t in ('article','li','div','a','section') and 8<len(txt)<700 and len(n['head'])==1:self.cards.append((txt,n))
+
+MONTH_DATE=r'(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},?\s+20\d{2}'
+ADAPTERS={
+ 'discovervail.com':('Vail, CO','/events/'),
+ 'townoffrisco.com':('Frisco, CO','/'),
+ 'dillonamphitheater.com':('Dillon Amphitheater, Dillon, CO','/'),
+ 'bellyupaspen.com':('Belly Up Aspen, Aspen, CO','/'),
+ 'arapahoebasin.com':('Arapahoe Basin, CO','/events/'),
+ 'coppercolorado.com':('Copper Mountain, CO','/'),
+}
+def card_events(raw,url,location):
+ p=Cards();p.feed(raw);out=[]
+ for txt,n in p.cards:
+  title=n['head'][0]; dates=list(dict.fromkeys(n['dates']))
+  if not dates:
+   dates=[]
+   for m in re.findall(MONTH_DATE,txt,re.I):
+    try:dates.append(dt.datetime.strptime(m.replace(',',''),'%B %d %Y').date().isoformat())
+    except ValueError:pass
+  dates=list(dict.fromkeys(dates))
+  if not dates or len(dates)>2 or len(title)<3 or title.lower() in ('events','upcoming events','view events calendar'):continue
+  links=[urllib.parse.urljoin(url,h) for h in n['links'] if not h.startswith(('#','mailto:','tel:'))]
+  link=next((h for h in links if re.search(r'event|show|concert|ticket',urllib.parse.urlsplit(h).path,re.I)),url)
+  e=normalize({'name':title,'startDate':dates[0],'endDate':dates[1] if len(dates)==2 else None,'location':location,'url':link},url)
+  if e:out.append(e)
+ return out
+
 def collect(source):
  policies={}; errors=[]; found={}; visited=set(); queue=[source]; feeds=[]
+ adapter=ADAPTERS.get(urllib.parse.urlsplit(source).netloc.removeprefix("www."))
  def fetch(url):
   u=urllib.parse.urlsplit(url); host=u.scheme+'://'+u.netloc
   if host not in policies:
@@ -105,6 +154,8 @@ def collect(source):
   if 'BEGIN:VCALENDAR' in raw[:300]:feed(raw,url);return
   p=Parser();p.feed(raw)
   for x in walk(p.data):add(normalize(x,url))
+  if adapter:
+   for e in card_events(raw,url,adapter[0]):add(e)
   if not discover:return
   l=Links();l.feed(raw)
   for href in l.urls:
@@ -113,6 +164,9 @@ def collect(source):
    if parts.path.endswith('.ics') or 'ical=' in parts.query:feeds.append(u)
    elif parts.netloc.removeprefix('www.')==origin and relevant(u) and u not in queue:queue.append(u)
  inspect(source,raw,True);visited.add(source)
+ if adapter:
+  target=urllib.parse.urljoin(source,adapter[1]);
+  if target!=source:queue.insert(0,target)
  # The Events Calendar public REST API, only on sites advertising WordPress.
  if 'wp-json' in raw or 'wp-content/' in raw:
   base=urllib.parse.urljoin(source,'/wp-json/tribe/events/v1/events')
@@ -144,15 +198,16 @@ def collect(source):
   try:inspect(url,fetch(url),True);visited.add(url)
   except Exception as exc:errors.append(str(exc))
  print('SOURCE',source,'pages',len(visited),'events',len(found),'errors',len(errors),errors[:2],flush=True)
- return list(found.values())
+ return list(found.values()), {"pages":len(visited),"errors":errors[:15]}
 def main():
  config=json.loads((ROOT/'sources.json').read_text()); cachefile=ROOT/'cache.json'; cache=json.loads(cachefile.read_text()) if cachefile.exists() else {}; successes=0; report={}
  def run(source):
-  try:return source,collect(source)
-  except Exception as exc:print('WARNING',source,str(exc),flush=True);return source,[]
+  try:
+   items,details=collect(source);return source,items,details
+  except Exception as exc:print('WARNING',source,str(exc),flush=True);return source,[],{"pages":0,"errors":[str(exc)]}
  with ThreadPoolExecutor(max_workers=5) as pool:
-  for source,items in pool.map(run,config['websites']):
-   report[source]={'collected_this_run':len(items),'previously_cached':len(cache.get(source,[]))}
+  for source,items,details in pool.map(run,config['websites']):
+   report[source]={'collected_this_run':len(items),'previously_cached':len(cache.get(source,[])),**details}
    if items:
     old={key(e):e for e in cache.get(source,[]) if date(e['start'])>=TODAY};old.update({key(e):e for e in items});cache[source]=list(old.values());successes+=1
  manual=json.loads((ROOT/'manual.json').read_text()); events={}
