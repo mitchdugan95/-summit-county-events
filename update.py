@@ -4,6 +4,7 @@ from zoneinfo import ZoneInfo
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 import xml.etree.ElementTree as ET
+from urllib.error import HTTPError
 TZ=ZoneInfo('America/Denver'); TODAY=dt.datetime.now(TZ).date(); NOW=dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
 ROOT=Path(__file__).parent; UA='SummitCalendar/1.0 (public event calendar)'
 class Parser(HTMLParser):
@@ -65,14 +66,19 @@ def collect(source):
  def fetch(url):
   u=urllib.parse.urlsplit(url); host=u.scheme+'://'+u.netloc
   if host not in policies:
-   rp=urllib.robotparser.RobotFileParser();rp.set_url(host+'/robots.txt');rp.parse(get(host+'/robots.txt').splitlines());policies[host]=rp
+   rp=urllib.robotparser.RobotFileParser();rp.set_url(host+'/robots.txt');
+   try:rp.parse(get(host+'/robots.txt').splitlines())
+   except HTTPError as exc:
+    if exc.code!=404:raise
+    rp.parse([])
+   policies[host]=rp
   if not policies[host].can_fetch(UA,url):raise RuntimeError('robots disallows '+url)
   time.sleep(.4);return get(url)
  def add(e):
   if e:found[key(e)]=e
  def relevant(url):
   u=urllib.parse.urlsplit(url); path=u.path.lower().rstrip('/')
-  return bool(re.search(r'/(events?|shows?|concerts?|calendar|festivals?|tickets?)(/|$)',path)) and not re.search(r'/(category|tag|page|archive)/',path)
+  return bool(re.search(r'/(events?|shows?|concerts?|calendar|festivals?|tickets?|live-music|entertainment|event-calendar|upcoming-events)(/|$)',path)) and not re.search(r'/(category|tag|page|archive)/',path)
  def feed(raw,url):
   for block in re.findall(r'BEGIN:VEVENT\r?\n(.*?)END:VEVENT',re.sub(r'\r?\n[ \t]','',raw),re.S):
    fields={}
@@ -107,6 +113,18 @@ def collect(source):
    if parts.path.endswith('.ics') or 'ical=' in parts.query:feeds.append(u)
    elif parts.netloc.removeprefix('www.')==origin and relevant(u) and u not in queue:queue.append(u)
  inspect(source,raw,True);visited.add(source)
+ # The Events Calendar public REST API, only on sites advertising WordPress.
+ if 'wp-json' in raw or 'wp-content/' in raw:
+  base=urllib.parse.urljoin(source,'/wp-json/tribe/events/v1/events')
+  for page in range(1,4):
+   try:
+    api=base+'?'+urllib.parse.urlencode({'start_date':TODAY.isoformat(),'per_page':50,'page':page})
+    data=json.loads(fetch(api)); items=data.get('events',[])
+    for x in items:
+     venue=x.get('venue') or {}; venue=venue if isinstance(venue,dict) else {}
+     add(normalize({'name':x.get('title'),'startDate':x.get('start_date'),'endDate':x.get('end_date'),'url':x.get('url'),'location':{'name':venue.get('venue'),'address':{'addressLocality':venue.get('city')}}},source))
+    if not items or page>=data.get('total_pages',1):break
+   except Exception as exc:errors.append('WP API: '+str(exc));break
  # Discover event detail URLs from declared sitemaps, with strict bounds.
  maps=list(next(iter(policies.values())).site_maps() or [])[:2]
  for m in maps:
@@ -120,19 +138,21 @@ def collect(source):
  for url in list(dict.fromkeys(feeds))[:3]:
   try:feed(fetch(url),url)
   except Exception as exc:errors.append(str(exc))
- for url in list(dict.fromkeys(queue))[:18]:
+ for url in queue:
+  if len(visited)>=30 or len(errors)>=15:break
   if url in visited or urllib.parse.urlsplit(url).netloc.removeprefix('www.')!=origin:continue
-  try:inspect(url,fetch(url),False);visited.add(url)
+  try:inspect(url,fetch(url),True);visited.add(url)
   except Exception as exc:errors.append(str(exc))
  print('SOURCE',source,'pages',len(visited),'events',len(found),'errors',len(errors),errors[:2],flush=True)
  return list(found.values())
 def main():
- config=json.loads((ROOT/'sources.json').read_text()); cachefile=ROOT/'cache.json'; cache=json.loads(cachefile.read_text()) if cachefile.exists() else {}; successes=0
+ config=json.loads((ROOT/'sources.json').read_text()); cachefile=ROOT/'cache.json'; cache=json.loads(cachefile.read_text()) if cachefile.exists() else {}; successes=0; report={}
  def run(source):
   try:return source,collect(source)
   except Exception as exc:print('WARNING',source,str(exc),flush=True);return source,[]
  with ThreadPoolExecutor(max_workers=5) as pool:
   for source,items in pool.map(run,config['websites']):
+   report[source]={'collected_this_run':len(items),'previously_cached':len(cache.get(source,[]))}
    if items:
     old={key(e):e for e in cache.get(source,[]) if date(e['start'])>=TODAY};old.update({key(e):e for e in items});cache[source]=list(old.values());successes+=1
  manual=json.loads((ROOT/'manual.json').read_text()); events={}
@@ -142,6 +162,7 @@ def main():
  if not events:raise SystemExit('No events available; refusing empty deployment')
  if not successes:print('WARNING: no live source refreshed; using retained/manual listings')
  cachefile.write_text(json.dumps(cache,indent=2,ensure_ascii=False)+'\n'); out=ROOT/'site';out.mkdir(exist_ok=True)
+ (out/'coverage.json').write_text(json.dumps(report,indent=2)+'\n')
  lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Summit County Events//EN','CALSCALE:GREGORIAN','X-WR-CALNAME:🏔️ Summit County Events','X-WR-TIMEZONE:America/Denver']
  for k,e in sorted(events.items(),key=lambda p:p[1]['start']):
   if 'Cancelled' in e.get('status','') or 'Postponed' in e.get('status',''):continue
