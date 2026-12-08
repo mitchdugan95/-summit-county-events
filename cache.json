@@ -1,0 +1,13 @@
+{
+  "https://warrenstation.com/": [
+    {
+      "name": "Pints with Patrol",
+      "start": "2026-12-10T17:30:00-07:00",
+      "end": "2026-12-10T20:30:00-07:00",
+      "location": "Warren Station Center for the Arts, Keystone",
+      "url": "https://warrenstation.com/event/pints-with-patrol-4/",
+      "source": "https://warrenstation.com/",
+      "status": "https://schema.org/EventScheduled"
+    }
+  ]
+}
