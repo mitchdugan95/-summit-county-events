@@ -2,6 +2,8 @@ import json, os, re, hashlib, datetime as dt, urllib.request, urllib.parse, urll
 from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
+import xml.etree.ElementTree as ET
 TZ=ZoneInfo('America/Denver'); TODAY=dt.datetime.now(TZ).date(); NOW=dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
 ROOT=Path(__file__).parent; UA='SummitCalendar/1.0 (public event calendar)'
 class Parser(HTMLParser):
@@ -17,7 +19,7 @@ class Parser(HTMLParser):
    except ValueError:pass
 
 def get(url):
- with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':UA}),timeout=25) as r:return r.read(8_000_000).decode('utf-8','replace')
+ with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':UA}),timeout=8) as r:return r.read(8_000_000).decode('utf-8','replace')
 def walk(x):
  if isinstance(x,list):
   for y in x:yield from walk(y)
@@ -52,23 +54,89 @@ def fold(s):
   line+=c
  return '\r\n'.join(out+[line])
 def key(e):return hashlib.sha256((e['name'].casefold()+'|'+e['start'][:10]+'|'+e['location'].casefold()).encode()).hexdigest()[:32]
+class Links(HTMLParser):
+ def __init__(self):super().__init__();self.urls=[]
+ def handle_starttag(self,t,a):
+  a=dict(a)
+  if t in ('a','link') and a.get('href'):self.urls.append(a['href'])
+
 def collect(source):
- u=urllib.parse.urlsplit(source); rp=urllib.robotparser.RobotFileParser(); robots=u.scheme+'://'+u.netloc+'/robots.txt'
- try:rp.parse(get(robots).splitlines())
- except Exception as exc:raise RuntimeError('robots policy unavailable') from exc
- if not rp.can_fetch(UA,source):raise RuntimeError('robots policy disallows collection')
- p=Parser();p.feed(get(source)); return [e for x in walk(p.data) if (e:=normalize(x,source))]
+ policies={}; errors=[]; found={}; visited=set(); queue=[source]; feeds=[]
+ def fetch(url):
+  u=urllib.parse.urlsplit(url); host=u.scheme+'://'+u.netloc
+  if host not in policies:
+   rp=urllib.robotparser.RobotFileParser();rp.set_url(host+'/robots.txt');rp.parse(get(host+'/robots.txt').splitlines());policies[host]=rp
+  if not policies[host].can_fetch(UA,url):raise RuntimeError('robots disallows '+url)
+  time.sleep(.4);return get(url)
+ def add(e):
+  if e:found[key(e)]=e
+ def relevant(url):
+  u=urllib.parse.urlsplit(url); path=u.path.lower().rstrip('/')
+  return bool(re.search(r'/(events?|shows?|concerts?|calendar|festivals?|tickets?)(/|$)',path)) and not re.search(r'/(category|tag|page|archive)/',path)
+ def feed(raw,url):
+  for block in re.findall(r'BEGIN:VEVENT\r?\n(.*?)END:VEVENT',re.sub(r'\r?\n[ \t]','',raw),re.S):
+   fields={}
+   for line in block.splitlines():
+    if ':' in line:
+     k,v=line.split(':',1);fields[k.split(';')[0]]=(k,v)
+   def val(k):return fields.get(k,('',''))[1].replace('\\,',',').replace('\\;',';').replace('\\n',' ')
+   def convert(k):
+    spec,v=fields.get(k,('',''))
+    if not v:return None
+    if len(v)==8:return dt.datetime.strptime(v,'%Y%m%d').date().isoformat()
+    d=dt.datetime.strptime(v.rstrip('Z'),'%Y%m%dT%H%M%S'); zone=re.search(r'TZID=([^;:]+)',spec)
+    return d.replace(tzinfo=dt.timezone.utc if v.endswith('Z') else ZoneInfo(zone.group(1)) if zone else TZ).isoformat()
+   if 'RRULE' in fields:continue
+   try:
+    start=convert('DTSTART');end=convert('DTEND')
+    if start and date(start)>=TODAY and date(start)<=TODAY+dt.timedelta(days=365):add(dict(name=val('SUMMARY'),start=start,end=end,location=val('LOCATION'),url=val('URL') or url,source=source,status='EventCancelled' if val('STATUS')=='CANCELLED' else ''))
+   except (ValueError,KeyError):continue
+ try:
+  raw=fetch(source);queue=[]
+ except Exception as exc:raise RuntimeError(str(exc))
+ origin=urllib.parse.urlsplit(source).netloc.removeprefix('www.')
+ def inspect(url,raw,discover):
+  if 'BEGIN:VCALENDAR' in raw[:300]:feed(raw,url);return
+  p=Parser();p.feed(raw)
+  for x in walk(p.data):add(normalize(x,url))
+  if not discover:return
+  l=Links();l.feed(raw)
+  for href in l.urls:
+   u=urllib.parse.urljoin(url,href).split('#')[0]; parts=urllib.parse.urlsplit(u)
+   if parts.scheme!='https':continue
+   if parts.path.endswith('.ics') or 'ical=' in parts.query:feeds.append(u)
+   elif parts.netloc.removeprefix('www.')==origin and relevant(u) and u not in queue:queue.append(u)
+ inspect(source,raw,True);visited.add(source)
+ # Discover event detail URLs from declared sitemaps, with strict bounds.
+ maps=list(next(iter(policies.values())).site_maps() or [])[:2]
+ for m in maps:
+  try:
+   root=ET.fromstring(fetch(m)); locs=[x.text for x in root.iter() if x.tag.split('}')[-1]=='loc' and x.text]
+   if root.tag.endswith('sitemapindex'):
+    for sub in [x for x in locs if re.search('event|show|post',x,re.I)][:2]:
+     tree=ET.fromstring(fetch(sub));queue.extend(x.text for x in tree.iter() if x.tag.split('}')[-1]=='loc' and x.text and relevant(x.text))
+   else:queue.extend(x for x in locs if relevant(x))
+  except Exception as exc:errors.append(str(exc))
+ for url in list(dict.fromkeys(feeds))[:3]:
+  try:feed(fetch(url),url)
+  except Exception as exc:errors.append(str(exc))
+ for url in list(dict.fromkeys(queue))[:18]:
+  if url in visited or urllib.parse.urlsplit(url).netloc.removeprefix('www.')!=origin:continue
+  try:inspect(url,fetch(url),False);visited.add(url)
+  except Exception as exc:errors.append(str(exc))
+ print('SOURCE',source,'pages',len(visited),'events',len(found),'errors',len(errors),errors[:2],flush=True)
+ return list(found.values())
 def main():
  config=json.loads((ROOT/'sources.json').read_text()); cachefile=ROOT/'cache.json'; cache=json.loads(cachefile.read_text()) if cachefile.exists() else {}; successes=0
- for source in config['websites']:
-  try:
-   events=collect(source)
-   if not events:raise RuntimeError('no upcoming structured events found; retaining prior data')
-   cache[source]=events;successes+=1;print(source,len(events))
-  except Exception as exc:print('WARNING',source,type(exc).__name__,str(exc))
-  time.sleep(1)
+ def run(source):
+  try:return source,collect(source)
+  except Exception as exc:print('WARNING',source,str(exc),flush=True);return source,[]
+ with ThreadPoolExecutor(max_workers=5) as pool:
+  for source,items in pool.map(run,config['websites']):
+   if items:
+    old={key(e):e for e in cache.get(source,[]) if date(e['start'])>=TODAY};old.update({key(e):e for e in items});cache[source]=list(old.values());successes+=1
  manual=json.loads((ROOT/'manual.json').read_text()); events={}
- for e in [e for v in cache.values() for e in v]+manual:
+ for e in manual+[e for v in cache.values() for e in v]:
   if date(e['start'])<TODAY:continue
   events[key(e)]=e
  if not events:raise SystemExit('No events available; refusing empty deployment')
