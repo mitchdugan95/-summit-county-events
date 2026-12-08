@@ -852,5 +852,234 @@
       "source": "https://www.steamboat.com/things-to-do/events/winterwondergrass",
       "status": ""
     }
+  ],
+  "https://discovervail.com/events/": [
+    {
+      "name": "December 4 - March 27, 2027",
+      "start": "2027-03-27",
+      "end": null,
+      "location": "Vail, CO",
+      "url": "https://discovervail.com/event/vail-yeti-hockey/",
+      "source": "https://discovervail.com/event/vail-yeti-hockey/",
+      "status": ""
+    },
+    {
+      "name": "Event Details",
+      "start": "2027-01-16",
+      "end": null,
+      "location": "Vail, CO",
+      "url": "https://discovervail.com/event/ian-asher-at-dobson/",
+      "source": "https://discovervail.com/event/ian-asher-at-dobson/",
+      "status": ""
+    }
+  ],
+  "https://www.townoffrisco.com/": [
+    {
+      "name": "When",
+      "start": "2026-12-17",
+      "end": "2026-12-20",
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/copper-mountain-events/toyota-us-grand-prix/",
+      "source": "https://www.townoffrisco.com/event/copper-mountain-events/toyota-us-grand-prix/",
+      "status": ""
+    },
+    {
+      "name": "When",
+      "start": "2026-12-24",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/copper-mountain-events/holiday-celebration-at-copper-mountain-copy/",
+      "source": "https://www.townoffrisco.com/event/copper-mountain-events/holiday-celebration-at-copper-mountain-copy/",
+      "status": ""
+    },
+    {
+      "name": "When",
+      "start": "2027-02-06",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/dog-events/mardi-gras-4paws/",
+      "source": "https://www.townoffrisco.com/event/dog-events/mardi-gras-4paws/",
+      "status": ""
+    },
+    {
+      "name": "Mardi Gras 4Paws",
+      "start": "2027-02-06",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/dog-events/mardi-gras-4paws/",
+      "source": "https://www.townoffrisco.com/event/kid-events/",
+      "status": ""
+    },
+    {
+      "name": "Spontaneous Combustion Bonfire & Fireworks",
+      "start": "2027-02-13",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/festival-events/spontaneous-combustion-bonfire-fireworks/",
+      "source": "https://www.townoffrisco.com/event/food-drink-events/",
+      "status": ""
+    },
+    {
+      "name": "Eat, Ski & Be Merry",
+      "start": "2027-02-06",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/nordic-center-events/eat-ski-be-merry/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "Gold Rush Nordic Ski Races",
+      "start": "2027-02-13",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/nordic-center-events/gold-rush-nordic-races/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "Frisco Freeze Winter Fat Bike Race",
+      "start": "2027-02-20",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/nordic-center-events/frisco-freeze-winter-bike-race/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "Frisco BrewSki",
+      "start": "2027-03-13",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/nordic-center-events/brewski/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "Run the Rockies Trail 5k, 10k, & Half Marathon",
+      "start": "2027-08-14",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/athletic-events/run-the-rockies-trail-10k-half-marathon/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "Bubble Gum Ski Race - Dual Slalom",
+      "start": "2027-02-10",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/frisco-adventure-park-events/bubble-gum-ski-race-series/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "Bubble Gum Ski Race - Dual Slalom",
+      "start": "2027-02-17",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/frisco-adventure-park-events/bubble-gum-ski-race-series/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "Bubble Gum Ski Race - Obstacle Course",
+      "start": "2027-02-24",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/frisco-adventure-park-events/bubble-gum-ski-race-series/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "Bubble Gum Ski Race - Dual Slalom",
+      "start": "2027-03-03",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/frisco-adventure-park-events/bubble-gum-ski-race-series/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "Bubble Gum Ski Race -Obstacle Course",
+      "start": "2027-03-10",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/frisco-adventure-park-events/bubble-gum-ski-race-series/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "Bubble Gum Ski Race - Dual Slalom",
+      "start": "2027-03-17",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/frisco-adventure-park-events/bubble-gum-ski-race-series/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "Mountain Goat Kids’ Trail Running Series",
+      "start": "2027-06-15",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/athletic-events/mountain-goat-kids-trail-running-series/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "Mountain Goat Kids’ Trail Running Series",
+      "start": "2027-06-29",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/athletic-events/mountain-goat-kids-trail-running-series/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "Frisco Duathlon",
+      "start": "2027-07-09",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/athletic-events/frisco-triathlon/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "Mountain Goat Kids’ Trail Running Series",
+      "start": "2027-07-13",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/athletic-events/mountain-goat-kids-trail-running-series/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "Mountain Goat Kids’ Trail Running Series",
+      "start": "2027-07-27",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/athletic-events/mountain-goat-kids-trail-running-series/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "Easter Egg Hunt",
+      "start": "2027-03-28",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/kid-events/easter-egg-hunt/",
+      "source": "https://www.townoffrisco.com/event/kid-events/",
+      "status": ""
+    },
+    {
+      "name": "Run the Rockies Road 10k & Half Marathon",
+      "start": "2027-09-18",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/athletic-events/run-the-rockies-road-10k-half-marathon/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    }
   ]
 }
