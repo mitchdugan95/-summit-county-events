@@ -4,7 +4,7 @@ from zoneinfo import ZoneInfo
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 import xml.etree.ElementTree as ET
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 from collections import defaultdict
 TZ=ZoneInfo('America/Denver'); TODAY=dt.datetime.now(TZ).date(); NOW=dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
 ROOT=Path(__file__).parent; UA='SummitCalendar/1.0 (public event calendar)'
@@ -21,7 +21,13 @@ class Parser(HTMLParser):
    except ValueError:pass
 
 def get(url):
- with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':UA}),timeout=8) as r:return r.read(8_000_000).decode('utf-8','replace')
+ for attempt in range(3):
+  try:
+   with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':UA}),timeout=8) as r:return r.read(8_000_000).decode('utf-8','replace')
+  except HTTPError:raise
+  except (URLError, TimeoutError):
+   if attempt==2:raise
+   time.sleep(2**attempt)
 def walk(x):
  if isinstance(x,list):
   for y in x:yield from walk(y)
@@ -85,12 +91,14 @@ class Cards(HTMLParser):
 
 MONTH_DATE=r'(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},?\s+20\d{2}'
 ADAPTERS={
+ 'dillonamp.com':('Dillon Amphitheater, Dillon, CO','/all-live-music'),
+ 'visitcoppermountain.com':('Copper Mountain, CO','/calendar'),
  'discovervail.com':('Vail, CO','/events/'),
  'townoffrisco.com':('Frisco, CO','/'),
  'dillonamphitheater.com':('Dillon Amphitheater, Dillon, CO','/'),
  'bellyupaspen.com':('Belly Up Aspen, Aspen, CO','/'),
  'arapahoebasin.com':('Arapahoe Basin, CO','/events/'),
- 'coppercolorado.com':('Copper Mountain, CO','/'),
+ 'coppercolorado.com':('Copper Mountain, CO','/events-activities/events-calendar/'),
 }
 def card_events(raw,url,location):
  p=Cards();p.feed(raw);out=[]
@@ -127,7 +135,7 @@ def collect(source):
   if e:found[key(e)]=e
  def relevant(url):
   u=urllib.parse.urlsplit(url); path=u.path.lower().rstrip('/')
-  return bool(re.search(r'/(events?|shows?|concerts?|calendar|festivals?|tickets?|live-music|entertainment|event-calendar|upcoming-events)(/|$)',path)) and not re.search(r'/(category|tag|page|archive)/',path)
+  return bool(re.search(r'/(events?|shows?|concerts?|calendar|festivals?|tickets?|live-music|all-live-music|events-activities|entertainment|event-calendar|upcoming-events)(/|$)',path)) and not re.search(r'/(category|tag|page|archive)/',path)
  def feed(raw,url):
   for block in re.findall(r'BEGIN:VEVENT\r?\n(.*?)END:VEVENT',re.sub(r'\r?\n[ \t]','',raw),re.S):
    fields={}
@@ -168,7 +176,7 @@ def collect(source):
   target=urllib.parse.urljoin(source,adapter[1]);
   if target!=source:queue.insert(0,target)
  # The Events Calendar public REST API, only on sites advertising WordPress.
- if 'wp-json' in raw or 'wp-content/' in raw:
+ if 'tribe-events' in raw or 'tribe/events/v1' in raw:
   base=urllib.parse.urljoin(source,'/wp-json/tribe/events/v1/events')
   for page in range(1,4):
    try:
@@ -199,14 +207,57 @@ def collect(source):
   except Exception as exc:errors.append(str(exc))
  print('SOURCE',source,'pages',len(visited),'events',len(found),'errors',len(errors),errors[:2],flush=True)
  return list(found.values()), {"pages":len(visited),"errors":errors[:15]}
+# V5: authorized provider feeds and artist watchlist.
+CITIES={'vail','avon','beaver creek','edwards','minturn','dillon','silverthorne','frisco','breckenridge','keystone','copper mountain','copper','leadville','steamboat springs','aspen','snowmass village','snowmass','ar apahoe basin','arapahoe basin','montezuma'}
+ARTISTS=['ILLENIUM','Louis the Child','GRiZ','Big Gigantic','Subtronics','CloZee','Odesza','Zeds Dead','John Summit','Dom Dolla','FISHER','Diplo','Marshmello','ZHU','Disco Lines','Pretty Lights','Tape B','LSDREAM','Of The Trees','Big Wild']
+NEW_SOURCES=['https://www.dillonamp.com/all-live-music','https://www.coppercolorado.com/events-activities/events-calendar/','https://www.visitcoppermountain.com/calendar']
+def regional(city,region,country):
+ return clean(city).casefold() in CITIES and clean(region).casefold() in {'co','colorado'} and clean(country).casefold() in {'us','usa','united states','united states of america'}
+def bandsintown(artist):
+ token=os.environ.get('BANDSINTOWN_APP_ID')
+ if not token:return [],{'pages':0,'errors':[],'status':'disabled: requires approved multi-artist access'}
+ url='https://rest.bandsintown.com/artists/'+urllib.parse.quote(artist,safe='')+'/events?'+urllib.parse.urlencode({'app_id':token,'date':'upcoming'})
+ data=json.loads(get(url));out=[]
+ for x in data:
+  v=x.get('venue') or {}
+  if not regional(v.get('city'),v.get('region'),v.get('country')):continue
+  e=normalize({'name':x.get('title') or artist,'startDate':x.get('datetime'),'url':x.get('url'),'location':{'name':v.get('name'),'address':{'addressLocality':v.get('city')}}},'https://www.bandsintown.com/')
+  if e:out.append(e)
+ return out,{'pages':1,'errors':[],'status':'ok'}
+def authorized_feed(label,env):
+ # Contract: an authorized HTTPS JSON feed of schema.org Event objects.
+ url=os.environ.get(env)
+ if not url:return [],{'pages':0,'errors':[],'status':'disabled: authorized feed URL not configured'}
+ if urllib.parse.urlsplit(url).scheme!='https':raise ValueError('HTTPS feed required')
+ data=json.loads(get(url));out=[]
+ for x in walk(data):
+  loc=x.get('location') or {};addr=loc.get('address') or {} if isinstance(loc,dict) else {}
+  if not isinstance(addr,dict):continue
+  country=addr.get('addressCountry');country=country.get('name') if isinstance(country,dict) else country
+  if not regional(addr.get('addressLocality'),addr.get('addressRegion'),country):continue
+  e=normalize(x,'https://'+label)
+  if e:out.append(e)
+ return out,{'pages':1,'errors':[],'status':'ok'}
 def main():
  config=json.loads((ROOT/'sources.json').read_text()); cachefile=ROOT/'cache.json'; cache=json.loads(cachefile.read_text()) if cachefile.exists() else {}; successes=0; report={}
  def run(source):
   try:
    items,details=collect(source);return source,items,details
   except Exception as exc:print('WARNING',source,str(exc),flush=True);return source,[],{"pages":0,"errors":[str(exc)]}
+ websites=[x for x in config['websites'] if urllib.parse.urlsplit(x).netloc.removeprefix('www.') not in {'dillonamphitheater.com','coppercolorado.com'}]+NEW_SOURCES
+ # Keep geographic discovery independent of the artist watchlist.
+ def job(source):
+  if source.startswith('artist:'):
+   try:items,details=bandsintown(source[7:]);return source,items,details
+   except Exception as exc:return source,[],{'pages':0,'errors':[type(exc).__name__],'status':'failed'}
+  if source in provider_env:
+   try:items,details=authorized_feed(source,provider_env[source]);return source,items,details
+   except Exception as exc:return source,[],{'pages':0,'errors':[type(exc).__name__],'status':'failed'}
+  return run(source)
+ provider_env={'axs.com':'AXS_EVENT_FEED_URL','tixr.com':'TIXR_EVENT_FEED_URL','artist-feeds':'ARTIST_EVENT_FEED_URL'}
+ print('Collector V5',flush=True)
  with ThreadPoolExecutor(max_workers=5) as pool:
-  for source,items,details in pool.map(run,config['websites']):
+  for source,items,details in pool.map(job,list(dict.fromkeys(websites))+list(provider_env)+['artist:'+a for a in ARTISTS]):
    report[source]={'collected_this_run':len(items),'previously_cached':len(cache.get(source,[])),**details}
    if items:
     old={key(e):e for e in cache.get(source,[]) if date(e['start'])>=TODAY};old.update({key(e):e for e in items});cache[source]=list(old.values());successes+=1
