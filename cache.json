@@ -260,6 +260,24 @@
       "url": "https://warrenstation.com/event/jewelry-at-the-station-a-diy-guided-jewelry-bar/",
       "source": "https://warrenstation.com/events/",
       "status": "https://schema.org/EventScheduled"
+    },
+    {
+      "name": "Fire & Ice: An Interactive Après Pairing",
+      "start": "2027-01-16T17:30:00-07:00",
+      "end": "2027-01-16T21:00:00-07:00",
+      "location": "Warren Station Center for the Arts, 164 Ida Belle Dr, Keystone, CO, 80435, United States",
+      "url": "https://warrenstation.com/event/fire-ice-an-interactive-apres-pairing/",
+      "source": "https://warrenstation.com/",
+      "status": ""
+    },
+    {
+      "name": "Fire & Ice: An Interactive Après Pairing",
+      "start": "2027-01-16T17:30:00-07:00",
+      "end": "2027-01-16T21:00:00-07:00",
+      "location": "Warren Station Center for the Arts, Keystone",
+      "url": "https://warrenstation.com/event/fire-ice-an-interactive-apres-pairing/",
+      "source": "https://warrenstation.com/events/",
+      "status": "https://schema.org/EventScheduled"
     }
   ],
   "https://10milemusic.com/": [
