@@ -61,5 +61,86 @@
     "source": "https://winterwondergrass.com/",
     "status": "",
     "end": "2027-03-08"
+  },
+  {
+    "start": "2026-12-17",
+    "name": "Toyota U.S. Grand Prix",
+    "location": "Superpipe, Center Village, Copper Mountain, CO",
+    "url": "https://www.coppercolorado.com/events-activities/events-calendar/grand-prix/",
+    "source": "https://www.coppercolorado.com/events-activities/events-calendar/grand-prix/",
+    "status": "",
+    "end": "2026-12-21"
+  },
+  {
+    "start": "2026-12-24",
+    "name": "Copper Mountain Holiday Celebration",
+    "location": "Eagle’s Landing, Center Village, Copper Mountain, CO",
+    "url": "https://www.coppercolorado.com/events-activities/events-calendar/holiday-celebration/",
+    "source": "https://www.coppercolorado.com/events-activities/events-calendar/holiday-celebration/",
+    "status": "",
+    "end": null
+  },
+  {
+    "start": "2026-12-31",
+    "name": "New Year's Eve at Copper",
+    "location": "Eagle’s Landing, Center Village, Copper Mountain, CO",
+    "url": "https://www.coppercolorado.com/events-activities/events-calendar/new-years-eve/",
+    "source": "https://www.coppercolorado.com/events-activities/events-calendar/new-years-eve/",
+    "status": "",
+    "end": null
+  },
+  {
+    "start": "2027-01-09",
+    "name": "USASA Rocky Mountain Series Halfpipe",
+    "location": "Superpipe, Center Village, Copper Mountain, CO",
+    "url": "https://www.coppercolorado.com/events-activities/events-calendar/RMS-halfpipe-2/",
+    "source": "https://www.coppercolorado.com/events-activities/events-calendar/RMS-halfpipe-2/",
+    "status": "",
+    "end": null
+  },
+  {
+    "start": "2027-01-16T06:30:00",
+    "name": "Copper Uphill Race Series: Challenge 1",
+    "location": "Center Village, Copper Mountain, CO",
+    "url": "https://www.coppercolorado.com/events-activities/events-calendar/uphill-race-series-january/",
+    "source": "https://www.coppercolorado.com/events-activities/events-calendar/uphill-race-series-january/",
+    "status": "",
+    "end": null
+  },
+  {
+    "start": "2027-01-23",
+    "name": "U.S. Revolution Tour",
+    "location": "Copper Mountain, CO",
+    "url": "https://www.coppercolorado.com/events-activities/events-calendar/us-revolution-tour/",
+    "source": "https://www.coppercolorado.com/events-activities/events-calendar/us-revolution-tour/",
+    "status": "",
+    "end": "2027-01-30"
+  },
+  {
+    "start": "2027-02-02",
+    "name": "IFSA Freeride World Qualifier & Junior Freeride Series",
+    "location": "Copper Bowl, Copper Mountain, CO",
+    "url": "https://www.coppercolorado.com/events-activities/events-calendar/ifsa-freeride-world-qualifier/",
+    "source": "https://www.coppercolorado.com/events-activities/events-calendar/ifsa-freeride-world-qualifier/",
+    "status": "",
+    "end": "2027-02-07"
+  },
+  {
+    "start": "2027-03-06T06:30:00",
+    "name": "Copper Uphill Race Series: Challenge 2",
+    "location": "Center Village, Copper Mountain, CO",
+    "url": "https://www.coppercolorado.com/events-activities/events-calendar/uphill-race-series-january/",
+    "source": "https://www.coppercolorado.com/events-activities/events-calendar/uphill-race-series-january/",
+    "status": "",
+    "end": null
+  },
+  {
+    "start": "2027-04-10T16:30:00",
+    "name": "Copper Uphill Race Series: The Grind Finale",
+    "location": "Center Village, Copper Mountain, CO",
+    "url": "https://www.coppercolorado.com/events-activities/events-calendar/uphill-race-series-january/",
+    "source": "https://www.coppercolorado.com/events-activities/events-calendar/uphill-race-series-january/",
+    "status": "",
+    "end": null
   }
 ]
