@@ -264,6 +264,10 @@ def main():
  manual=json.loads((ROOT/'manual.json').read_text()); events={}
  for e in manual+[e for v in cache.values() for e in v]:
   if date(e['start'])<TODAY:continue
+  # Frisco's Copper event cards can return their "When" label as an event title.
+  if e['name'].strip().casefold()=='when':
+   link=urllib.parse.urlsplit(e.get('url') or '')
+   if link.netloc.lower().removeprefix('www.')=='townoffrisco.com' and link.path.startswith('/event/copper-mountain-events/'):continue
   events[key(e)]=e
  if not events:raise SystemExit('No events available; refusing empty deployment')
  if not successes:print('WARNING: no live source refreshed; using retained/manual listings')
