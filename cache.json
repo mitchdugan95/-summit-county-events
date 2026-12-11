@@ -1,24 +1,6 @@
 {
   "https://warrenstation.com/": [
     {
-      "name": "Pints with Patrol",
-      "start": "2026-12-10T17:30:00-07:00",
-      "end": "2026-12-10T20:30:00-07:00",
-      "location": "Warren Station Center for the Arts, Keystone",
-      "url": "https://warrenstation.com/event/pints-with-patrol-4/",
-      "source": "https://warrenstation.com/events/",
-      "status": "https://schema.org/EventScheduled"
-    },
-    {
-      "name": "Pints with Patrol",
-      "start": "2026-12-10T17:30:00-07:00",
-      "end": "2026-12-10T20:30:00-07:00",
-      "location": "Warren Station Center for the Arts, 164 Ida Belle Dr, Keystone, CO, 80435, United States",
-      "url": "https://warrenstation.com/event/pints-with-patrol-4/",
-      "source": "https://warrenstation.com/",
-      "status": ""
-    },
-    {
       "name": "Goods in the Woods Holiday Market",
       "start": "2026-12-12T13:00:00-07:00",
       "end": "2026-12-12T17:00:00-07:00",
@@ -276,6 +258,24 @@
       "end": "2027-01-16T21:00:00-07:00",
       "location": "Warren Station Center for the Arts, Keystone",
       "url": "https://warrenstation.com/event/fire-ice-an-interactive-apres-pairing/",
+      "source": "https://warrenstation.com/events/",
+      "status": "https://schema.org/EventScheduled"
+    },
+    {
+      "name": "Sound Healing with Cody: A Journey Through the Chakras",
+      "start": "2027-01-09T15:30:00-07:00",
+      "end": "2027-01-09T17:00:00-07:00",
+      "location": "Warren Station Center for the Arts, 164 Ida Belle Dr, Keystone, CO, 80435, United States",
+      "url": "https://warrenstation.com/event/sound-healing-with-cody-a-journey-through-the-chakras/",
+      "source": "https://warrenstation.com/",
+      "status": ""
+    },
+    {
+      "name": "Sound Healing with Cody: A Journey Through the Chakras",
+      "start": "2027-01-09T15:30:00-07:00",
+      "end": "2027-01-09T17:00:00-07:00",
+      "location": "Warren Station Center for the Arts, Keystone",
+      "url": "https://warrenstation.com/event/sound-healing-with-cody-a-journey-through-the-chakras/",
       "source": "https://warrenstation.com/events/",
       "status": "https://schema.org/EventScheduled"
     }
@@ -932,6 +932,105 @@
       "url": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-29",
       "source": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-29",
       "status": ""
+    },
+    {
+      "name": "Comedy on the Mountain",
+      "start": "2027-01-16T18:00",
+      "end": "2027-01-16T21:45",
+      "location": "Thunderhead Lodge, Steamboat Resort",
+      "url": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-1_16",
+      "source": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-1_16",
+      "status": ""
+    },
+    {
+      "name": "Comedy on the Mountain",
+      "start": "2027-01-02T18:00",
+      "end": "2027-01-02T21:45",
+      "location": "Thunderhead Lodge, Steamboat Resort",
+      "url": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-1_2",
+      "source": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-1_2",
+      "status": ""
+    },
+    {
+      "name": "Comedy on the Mountain",
+      "start": "2027-01-23T18:00",
+      "end": "2027-01-23T21:45",
+      "location": "Thunderhead Lodge, Steamboat Resort",
+      "url": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-1_23",
+      "source": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-1_23",
+      "status": ""
+    },
+    {
+      "name": "Comedy on the Mountain",
+      "start": "2027-01-30T18:00",
+      "end": "2027-01-30T21:45",
+      "location": "Thunderhead Lodge, Steamboat Resort",
+      "url": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-1_30",
+      "source": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-1_30",
+      "status": ""
+    },
+    {
+      "name": "Comedy on the Mountain",
+      "start": "2027-02-13T18:00",
+      "end": "2027-02-13T21:45",
+      "location": "Thunderhead Lodge, Steamboat Resort",
+      "url": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-2_13",
+      "source": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-2_13",
+      "status": ""
+    },
+    {
+      "name": "Comedy on the Mountain",
+      "start": "2027-02-20T18:00",
+      "end": "2027-02-20T21:45",
+      "location": "Thunderhead Lodge, Steamboat Resort",
+      "url": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-2_20",
+      "source": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-2_20",
+      "status": ""
+    },
+    {
+      "name": "Comedy on the Mountain",
+      "start": "2027-02-27T18:00",
+      "end": "2027-02-27T21:45",
+      "location": "Thunderhead Lodge, Steamboat Resort",
+      "url": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-2_27",
+      "source": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-2_27",
+      "status": ""
+    },
+    {
+      "name": "Comedy on the Mountain",
+      "start": "2027-03-13T18:00",
+      "end": "2027-03-13T21:45",
+      "location": "Thunderhead Lodge, Steamboat Resort",
+      "url": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-3_13",
+      "source": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-3_13",
+      "status": ""
+    },
+    {
+      "name": "Comedy on the Mountain",
+      "start": "2027-03-20T18:00",
+      "end": "2027-03-20T21:45",
+      "location": "Thunderhead Lodge, Steamboat Resort",
+      "url": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-3_20",
+      "source": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-3_20",
+      "status": ""
+    },
+    {
+      "name": "Comedy on the Mountain",
+      "start": "2027-03-27T18:00",
+      "end": "2027-03-27T21:45",
+      "location": "Thunderhead Lodge, Steamboat Resort",
+      "url": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-3_27",
+      "source": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-3_27",
+      "status": ""
+    },
+    {
+      "name": "Comedy on the Mountain",
+      "start": "2027-03-06T18:00",
+      "end": "2027-03-06T21:45",
+      "location": "Thunderhead Lodge, Steamboat Resort",
+      "url": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-3_6",
+      "source": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-3_6",
+      "status": ""
     }
   ],
   "https://discovervail.com/events/": [
@@ -1169,6 +1268,15 @@
       "location": "Frisco, CO",
       "url": "https://www.townoffrisco.com/event/copper-mountain-events/new-years-eve-at-copper-mountain/",
       "source": "https://www.townoffrisco.com/event/copper-mountain-events/new-years-eve-at-copper-mountain/",
+      "status": ""
+    },
+    {
+      "name": "When",
+      "start": "2026-12-26",
+      "end": "2027-02-13",
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/festival-events/spontaneous-combustion-bonfire-fireworks/frisco-christmas-tree-drop-off/",
+      "source": "https://www.townoffrisco.com/event/festival-events/spontaneous-combustion-bonfire-fireworks/frisco-christmas-tree-drop-off/",
       "status": ""
     }
   ]
