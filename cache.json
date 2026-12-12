@@ -282,15 +282,6 @@
   ],
   "https://10milemusic.com/": [
     {
-      "name": "Sunsquabi with Chris Karns, Dark City Agent",
-      "start": "2026-12-11T19:30:00-07:00",
-      "end": "2026-12-11T19:30:00-07:00",
-      "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
-      "url": "https://10milemusic.com/show/sunsquabi/",
-      "source": "https://10milemusic.com/",
-      "status": ""
-    },
-    {
       "name": "THOUGHT PROCESS LIVE ft. Adam Deitch, Blookah & Foxtail with Blookah, Goosebumpz, Soundkissed & Mithridates",
       "start": "2026-12-12T20:00:00-07:00",
       "end": "2026-12-12T23:30:00-07:00",
@@ -498,15 +489,6 @@
       "status": ""
     },
     {
-      "name": "Sunsquabi with Chris Karns, Dark City Agent",
-      "start": "2026-12-11T19:30:00-07:00",
-      "end": "2026-12-11T19:30:00-07:00",
-      "location": "10 Mile Music Hall, Frisco",
-      "url": "https://10milemusic.com/show/sunsquabi/",
-      "source": "https://10milemusic.com/show/sunsquabi/",
-      "status": "https://schema.org/EventScheduled"
-    },
-    {
       "name": "THOUGHT PROCESS LIVE ft. Adam Deitch, Blookah & Foxtail with Blookah, Goosebumpz, Soundkissed & Mithridates",
       "start": "2026-12-12T20:00:00-07:00",
       "end": "2026-12-12T23:30:00-07:00",
@@ -701,7 +683,7 @@
       "end": "2027-02-28T20:00:00-07:00",
       "location": "10 Mile Music Hall, Frisco",
       "url": "https://10milemusic.com/show/traffic-jams-bluegrass-craft-beer-tastings-sunday-concert-series-4/",
-      "source": "https://10milemusic.com/shows/list/",
+      "source": "https://10milemusic.com/show/traffic-jams-bluegrass-craft-beer-tastings-sunday-concert-series-4/",
       "status": "https://schema.org/EventScheduled"
     },
     {
