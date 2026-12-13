@@ -37,6 +37,18 @@ def walk(x):
   for y in x.values():yield from walk(y)
 def clean(s):return re.sub(r'\s+',' ',html.unescape(re.sub('<[^>]+>','',str(s or '')))).strip()
 def date(s):return dt.date.fromisoformat(s[:10])
+def still_current(e):
+ if date(e['start'])>=TODAY:return True
+ end=e.get('end')
+ if not end:return False
+ try:
+  # All-day DTEND is exclusive; timed ends use Mountain midnight.
+  if len(end)==10:return dt.date.fromisoformat(end)>TODAY
+  d=dt.datetime.fromisoformat(end.replace('Z','+00:00'))
+  if d.tzinfo is None:d=d.replace(tzinfo=TZ)
+  return d>dt.datetime.combine(TODAY,dt.time.min,tzinfo=TZ)
+ except (ValueError,TypeError):return False
+
 def normalize(x,source):
  name=clean(x.get('name')); start=x.get('startDate'); end=x.get('endDate'); url=x.get('url') or x.get('@id') or source
  if not name or not isinstance(start,str):return None
@@ -260,10 +272,10 @@ def main():
   for source,items,details in pool.map(job,list(dict.fromkeys(websites))+list(provider_env)+['artist:'+a for a in ARTISTS]):
    report[source]={'collected_this_run':len(items),'previously_cached':len(cache.get(source,[])),**details}
    if items:
-    old={key(e):e for e in cache.get(source,[]) if date(e['start'])>=TODAY};old.update({key(e):e for e in items});cache[source]=list(old.values());successes+=1
+    old={key(e):e for e in cache.get(source,[]) if still_current(e)};old.update({key(e):e for e in items});cache[source]=list(old.values());successes+=1
  manual=json.loads((ROOT/'manual.json').read_text()); events={}
  for e in manual+[e for v in cache.values() for e in v]:
-  if date(e['start'])<TODAY:continue
+  if not still_current(e):continue
   # Frisco's Copper event cards can return their "When" label as an event title.
   if e['name'].strip().casefold()=='when':
    link=urllib.parse.urlsplit(e.get('url') or '')
