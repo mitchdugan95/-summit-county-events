@@ -27,13 +27,31 @@
     "end": "2026-12-20"
   },
   {
-    "start": "2026-12-19",
-    "name": "RL Grime & PHRVA",
-    "location": "Breckenridge",
+    "start": "2026-12-19T19:00:00",
+    "name": "PHRVA",
+    "location": "Blue River Plaza, Breckenridge, CO",
     "url": "https://gobreck.com/event/ullr-fest/",
     "source": "https://gobreck.com/event/ullr-fest/",
     "status": "",
     "end": null
+  },
+  {
+    "start": "2026-12-19T20:00:00",
+    "name": "RL Grime",
+    "location": "Blue River Plaza, Breckenridge, CO",
+    "url": "https://gobreck.com/event/ullr-fest/",
+    "source": "https://gobreck.com/event/ullr-fest/",
+    "status": "",
+    "end": null
+  },
+  {
+    "start": "2026-12-18",
+    "name": "Rockstar Energy Open: ParkStyle Snowboarding",
+    "location": "Base of Peak 8, Breckenridge Ski Resort, CO",
+    "url": "https://news.vailresorts.com/RSEOBreck",
+    "source": "https://news.vailresorts.com/RSEOBreck",
+    "status": "",
+    "end": "2026-12-21"
   },
   {
     "start": "2026-12-30",

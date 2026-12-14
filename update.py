@@ -276,6 +276,10 @@ def main():
  manual=json.loads((ROOT/'manual.json').read_text()); events={}
  for e in manual+[e for v in cache.values() for e in v]:
   if not still_current(e):continue
+  # Prefer the verified manual festival dates over this specific duplicate.
+  if (e['name'].strip().casefold()=='breckenridge ullr fest'
+      and e['start'][:10]=='2026-12-17'
+      and (e.get('url') or '').rstrip('/')=='https://gobreck.com/event/ullr-fest'):continue
   # Frisco's Copper event cards can return their "When" label as an event title.
   if e['name'].strip().casefold()=='when':
    link=urllib.parse.urlsplit(e.get('url') or '')
