@@ -1,15 +1,6 @@
 {
   "https://warrenstation.com/": [
     {
-      "name": "Goods in the Woods Holiday Market",
-      "start": "2026-12-12T13:00:00-07:00",
-      "end": "2026-12-12T17:00:00-07:00",
-      "location": "Warren Station Center for the Arts, 164 Ida Belle Dr, Keystone, CO, 80435, United States",
-      "url": "https://warrenstation.com/event/goods-in-the-woods-holiday-market/",
-      "source": "https://warrenstation.com/",
-      "status": ""
-    },
-    {
       "name": "Winter Comedy Night: Phil Palisoul",
       "start": "2026-12-18T19:30:00-07:00",
       "end": "2026-12-18T22:00:00-07:00",
@@ -145,15 +136,6 @@
       "status": ""
     },
     {
-      "name": "Goods in the Woods Holiday Market",
-      "start": "2026-12-12T13:00:00-07:00",
-      "end": "2026-12-12T17:00:00-07:00",
-      "location": "Warren Station Center for the Arts, Keystone",
-      "url": "https://warrenstation.com/event/goods-in-the-woods-holiday-market/",
-      "source": "https://warrenstation.com/events/",
-      "status": "https://schema.org/EventScheduled"
-    },
-    {
       "name": "Winter Comedy Night: Phil Palisoul",
       "start": "2026-12-18T19:30:00-07:00",
       "end": "2026-12-18T22:00:00-07:00",
@@ -281,24 +263,6 @@
     }
   ],
   "https://10milemusic.com/": [
-    {
-      "name": "TRAFFIC JAMS - Road to Ullrgrass - Bluegrass & Craft Beer Tastings - Sunday Concert Series",
-      "start": "2026-12-13T13:00:00-07:00",
-      "end": "2026-12-13T20:00:00-07:00",
-      "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
-      "url": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-7/",
-      "source": "https://10milemusic.com/",
-      "status": ""
-    },
-    {
-      "name": "CORAL CREEK DUO - Bill McKay & Chris Thompson",
-      "start": "2026-12-13T16:00:00-07:00",
-      "end": "2026-12-13T19:00:00-07:00",
-      "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
-      "url": "https://10milemusic.com/show/coral-creek-duo-bill-mckay-chris-thompson/",
-      "source": "https://10milemusic.com/",
-      "status": ""
-    },
     {
       "name": "TRAFFIC JAMS - Road to Ullrgrass - Bluegrass & Craft Beer Tastings - Sunday Concert Series",
       "start": "2026-12-20T13:00:00-07:00",
@@ -481,24 +445,6 @@
     },
     {
       "name": "TRAFFIC JAMS – Road to Ullrgrass – Bluegrass & Craft Beer Tastings – Sunday Concert Series",
-      "start": "2026-12-13T13:00:00-07:00",
-      "end": "2026-12-13T20:00:00-07:00",
-      "location": "10 Mile Music Hall, Frisco",
-      "url": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-7/",
-      "source": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-7/",
-      "status": "https://schema.org/EventScheduled"
-    },
-    {
-      "name": "CORAL CREEK DUO – Bill McKay & Chris Thompson",
-      "start": "2026-12-13T16:00:00-07:00",
-      "end": "2026-12-13T19:00:00-07:00",
-      "location": "10 Mile Music Hall, Frisco",
-      "url": "https://10milemusic.com/show/coral-creek-duo-bill-mckay-chris-thompson/",
-      "source": "https://10milemusic.com/show/coral-creek-duo-bill-mckay-chris-thompson/",
-      "status": "https://schema.org/EventScheduled"
-    },
-    {
-      "name": "TRAFFIC JAMS – Road to Ullrgrass – Bluegrass & Craft Beer Tastings – Sunday Concert Series",
       "start": "2026-12-20T13:00:00-07:00",
       "end": "2026-12-20T20:00:00-07:00",
       "location": "10 Mile Music Hall, Frisco",
@@ -521,7 +467,7 @@
       "end": "2026-12-27T20:00:00-07:00",
       "location": "10 Mile Music Hall, Frisco",
       "url": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-9/",
-      "source": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-9/",
+      "source": "https://10milemusic.com/shows/month/2027-01/",
       "status": "https://schema.org/EventScheduled"
     },
     {
@@ -530,7 +476,7 @@
       "end": "2026-12-30T23:30:00-07:00",
       "location": "10 Mile Music Hall, Frisco",
       "url": "https://10milemusic.com/show/boombox/",
-      "source": "https://10milemusic.com/show/boombox/",
+      "source": "https://10milemusic.com/shows/month/2027-01/",
       "status": "https://schema.org/EventScheduled"
     },
     {
@@ -539,7 +485,7 @@
       "end": "2026-12-31T23:30:00-07:00",
       "location": "10 Mile Music Hall, Frisco",
       "url": "https://10milemusic.com/show/late-night-radio/",
-      "source": "https://10milemusic.com/show/late-night-radio/",
+      "source": "https://10milemusic.com/shows/month/2027-01/",
       "status": "https://schema.org/EventScheduled"
     },
     {
@@ -548,7 +494,7 @@
       "end": "2027-01-03T20:00:00-07:00",
       "location": "10 Mile Music Hall, Frisco",
       "url": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-10/",
-      "source": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-10/",
+      "source": "https://10milemusic.com/shows/month/2027-01/",
       "status": "https://schema.org/EventScheduled"
     },
     {
@@ -557,7 +503,7 @@
       "end": "2027-01-10T20:00:00-07:00",
       "location": "10 Mile Music Hall, Frisco",
       "url": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-11/",
-      "source": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-11/",
+      "source": "https://10milemusic.com/shows/month/2027-01/",
       "status": "https://schema.org/EventScheduled"
     },
     {
@@ -566,7 +512,7 @@
       "end": "2027-01-16T23:30:00-07:00",
       "location": "10 Mile Music Hall, Frisco",
       "url": "https://10milemusic.com/show/jkyl-hyde-with-klo/",
-      "source": "https://10milemusic.com/show/jkyl-hyde-with-klo/",
+      "source": "https://10milemusic.com/shows/month/2027-01/",
       "status": "https://schema.org/EventScheduled"
     },
     {
@@ -575,7 +521,7 @@
       "end": "2027-01-17T20:00:00-07:00",
       "location": "10 Mile Music Hall, Frisco",
       "url": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-12/",
-      "source": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-12/",
+      "source": "https://10milemusic.com/shows/month/2027-01/",
       "status": "https://schema.org/EventScheduled"
     },
     {
@@ -584,7 +530,7 @@
       "end": "2027-01-17T23:30:00-07:00",
       "location": "10 Mile Music Hall, Frisco",
       "url": "https://10milemusic.com/show/railroad-earth/",
-      "source": "https://10milemusic.com/show/railroad-earth/",
+      "source": "https://10milemusic.com/shows/month/2027-01/",
       "status": "https://schema.org/EventScheduled"
     },
     {
@@ -593,7 +539,7 @@
       "end": "2027-01-23T23:30:00-07:00",
       "location": "10 Mile Music Hall, Frisco",
       "url": "https://10milemusic.com/show/steely-dead-a-sonic-fusion-of-the-grateful-dead-and-steely-dan/",
-      "source": "https://10milemusic.com/show/steely-dead-a-sonic-fusion-of-the-grateful-dead-and-steely-dan/",
+      "source": "https://10milemusic.com/shows/month/2027-01/",
       "status": "https://schema.org/EventScheduled"
     },
     {
@@ -602,7 +548,7 @@
       "end": "2027-01-24T20:00:00-07:00",
       "location": "10 Mile Music Hall, Frisco",
       "url": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-13/",
-      "source": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-13/",
+      "source": "https://10milemusic.com/shows/month/2027-01/",
       "status": "https://schema.org/EventScheduled"
     },
     {
@@ -611,7 +557,7 @@
       "end": "2027-01-28T23:30:00-07:00",
       "location": "10 Mile Music Hall, Frisco",
       "url": "https://10milemusic.com/show/jammy-buffet/",
-      "source": "https://10milemusic.com/show/jammy-buffet/",
+      "source": "https://10milemusic.com/shows/month/2027-01/",
       "status": "https://schema.org/EventScheduled"
     },
     {
@@ -620,7 +566,7 @@
       "end": "2027-01-31T20:00:00-07:00",
       "location": "10 Mile Music Hall, Frisco",
       "url": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-14/",
-      "source": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-14/",
+      "source": "https://10milemusic.com/shows/month/2027-01/",
       "status": "https://schema.org/EventScheduled"
     },
     {
