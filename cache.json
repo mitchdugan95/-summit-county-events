@@ -660,15 +660,6 @@
       "status": ""
     },
     {
-      "name": "OPEN DECKS NIGHT @ 10 Mile Music Hall",
-      "start": "2026-12-16T19:30:00-07:00",
-      "end": "2026-12-16T23:30:00-07:00",
-      "location": "10 Mile Music Hall, Frisco",
-      "url": "https://10milemusic.com/show/open-decks-night-10-mile-music-hall/",
-      "source": "https://10milemusic.com/show/open-decks-night-10-mile-music-hall/",
-      "status": "https://schema.org/EventScheduled"
-    },
-    {
       "name": "Moonstone Quill @ The TRAFFIC JAM – Road to Ullrgrass – Bluegrass & Craft Beer Tastings",
       "start": "2026-12-27T13:00:00-07:00",
       "end": "2026-12-27T20:00:00-07:00",
@@ -759,15 +750,6 @@
       "status": "https://schema.org/EventScheduled"
     },
     {
-      "name": "OPEN DECKS NIGHT @ 10 Mile Music Hall",
-      "start": "2026-12-16T19:30:00-07:00",
-      "end": "2026-12-16T23:30:00-07:00",
-      "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
-      "url": "https://10milemusic.com/show/open-decks-night-10-mile-music-hall/",
-      "source": "https://10milemusic.com/",
-      "status": ""
-    },
-    {
       "name": "Moonstone Quill @ The TRAFFIC JAM - Road to Ullrgrass - Bluegrass & Craft Beer Tastings",
       "start": "2026-12-27T13:00:00-07:00",
       "end": "2026-12-27T20:00:00-07:00",
@@ -854,6 +836,24 @@
       "end": "2027-02-07T20:00:00-07:00",
       "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
       "url": "https://10milemusic.com/show/traffic-jams-bluegrass-craft-beer-tastings-sunday-concert-series/",
+      "source": "https://10milemusic.com/",
+      "status": ""
+    },
+    {
+      "name": "10 Mile Holiday Jam",
+      "start": "2026-12-18T20:00:00-07:00",
+      "end": "2026-12-18T23:30:00-07:00",
+      "location": "10 Mile Music Hall, Frisco",
+      "url": "https://10milemusic.com/show/10-mile-holiday-jam/",
+      "source": "https://10milemusic.com/show/10-mile-holiday-jam/",
+      "status": "https://schema.org/EventScheduled"
+    },
+    {
+      "name": "10 Mile Holiday Jam",
+      "start": "2026-12-18T20:00:00-07:00",
+      "end": "2026-12-18T23:30:00-07:00",
+      "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
+      "url": "https://10milemusic.com/show/10-mile-holiday-jam/",
       "source": "https://10milemusic.com/",
       "status": ""
     }
@@ -1183,6 +1183,15 @@
       "location": "All Out Ski Trail",
       "url": "https://www.steamboat.com/things-to-do/events/2026-murphy-roberts-holiday-classic",
       "source": "https://www.steamboat.com/things-to-do/events/2026-murphy-roberts-holiday-classic",
+      "status": ""
+    },
+    {
+      "name": "Comedy on the Mountain",
+      "start": "2027-01-09T18:00",
+      "end": "2027-01-09T21:45",
+      "location": "Thunderhead Lodge, Steamboat Resort",
+      "url": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-1_9",
+      "source": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-1_9",
       "status": ""
     }
   ],
