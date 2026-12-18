@@ -275,6 +275,11 @@ def main():
     old={key(e):e for e in cache.get(source,[]) if still_current(e)};old.update({key(e):e for e in items});cache[source]=list(old.values());successes+=1
  manual=json.loads((ROOT/'manual.json').read_text()); events={}
  for e in manual+[e for v in cache.values() for e in v]:
+  # The organizer includes February 2; all-day DTEND is exclusive.
+  if (e['name']=='International Snow Sculpture Championships'
+      and e['start']=='2027-01-23' and e.get('end')=='2027-02-02'
+      and (e.get('url') or '').rstrip('/')=='https://gobreck.com/event/international-snow-sculpture-championships'):
+   e=dict(e,end='2027-02-03')
   if not still_current(e):continue
   # Prefer the verified manual festival dates over this specific duplicate.
   if (e['name'].strip().casefold()=='breckenridge ullr fest'

@@ -160,5 +160,59 @@
     "source": "https://www.coppercolorado.com/events-activities/events-calendar/uphill-race-series-january/",
     "status": "",
     "end": null
+  },
+  {
+    "name": "DJ Nu-Mark (free ticket required)",
+    "start": "2027-01-27T21:00:00-07:00",
+    "end": null,
+    "location": "Riverwalk Center, 150 W Adams Ave, Breckenridge, CO",
+    "url": "https://breckcreate.org/events/dj-nu-mark",
+    "source": "https://breckcreate.org/events/dj-nu-mark",
+    "status": ""
+  },
+  {
+    "name": "X Games Aspen (free daily until 4 p.m.)",
+    "start": "2027-01-29",
+    "end": "2027-02-01",
+    "location": "Buttermilk Mountain, Aspen, CO",
+    "url": "https://www.xgames.com/events/aspen-2027/",
+    "source": "https://www.xgames.com/events/aspen-2027/",
+    "status": ""
+  },
+  {
+    "name": "ZHU at X Games (ticketed evening)",
+    "start": "2027-01-29",
+    "end": null,
+    "location": "Buttermilk Mountain, Aspen, CO",
+    "url": "https://www.xgames.com/events/aspen-2027/",
+    "source": "https://www.xgames.com/events/aspen-2027/",
+    "status": ""
+  },
+  {
+    "name": "Marshmello at X Games (ticketed evening)",
+    "start": "2027-01-30",
+    "end": null,
+    "location": "Buttermilk Mountain, Aspen, CO",
+    "url": "https://www.xgames.com/events/aspen-2027/",
+    "source": "https://www.xgames.com/events/aspen-2027/",
+    "status": ""
+  },
+  {
+    "name": "Marshmello at Belly Up Aspen",
+    "start": "2027-01-29T22:00:00-07:00",
+    "end": null,
+    "location": "Belly Up Aspen, 450 S Galena St, Aspen, CO",
+    "url": "https://bellyupaspen.com/events/marshmello-2/",
+    "source": "https://bellyupaspen.com/events/marshmello-2/",
+    "status": ""
+  },
+  {
+    "name": "ZHU at Belly Up Aspen",
+    "start": "2027-01-30T22:00:00-07:00",
+    "end": null,
+    "location": "Belly Up Aspen, 450 S Galena St, Aspen, CO",
+    "url": "https://bellyupaspen.com/events/zhu-6/",
+    "source": "https://bellyupaspen.com/events/zhu-6/",
+    "status": ""
   }
 ]
