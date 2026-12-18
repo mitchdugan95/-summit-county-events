@@ -856,6 +856,42 @@
       "url": "https://10milemusic.com/show/10-mile-holiday-jam/",
       "source": "https://10milemusic.com/",
       "status": ""
+    },
+    {
+      "name": "lespecial",
+      "start": "2027-03-04T20:00:00-07:00",
+      "end": "2027-03-04T23:30:00-07:00",
+      "location": "10 Mile Music Hall, Frisco",
+      "url": "https://10milemusic.com/show/lespecial/",
+      "source": "https://10milemusic.com/shows/list/",
+      "status": "https://schema.org/EventScheduled"
+    },
+    {
+      "name": "Clay Street Unit with Shelby Means & Joel Timmons",
+      "start": "2027-03-27T20:00:00-06:00",
+      "end": "2027-03-27T23:30:00-06:00",
+      "location": "10 Mile Music Hall, Frisco",
+      "url": "https://10milemusic.com/show/lay-street-unit-with-shelby-means-joel-timmons/",
+      "source": "https://10milemusic.com/shows/list/",
+      "status": "https://schema.org/EventScheduled"
+    },
+    {
+      "name": "lespecial",
+      "start": "2027-03-04T20:00:00-07:00",
+      "end": "2027-03-04T23:30:00-07:00",
+      "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
+      "url": "https://10milemusic.com/show/lespecial/",
+      "source": "https://10milemusic.com/",
+      "status": ""
+    },
+    {
+      "name": "Clay Street Unit with Shelby Means & Joel Timmons",
+      "start": "2027-03-27T20:00:00-06:00",
+      "end": "2027-03-27T23:30:00-06:00",
+      "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
+      "url": "https://10milemusic.com/show/lay-street-unit-with-shelby-means-joel-timmons/",
+      "source": "https://10milemusic.com/",
+      "status": ""
     }
   ],
   "https://gobreck.com/special-events/": [
@@ -1193,6 +1229,15 @@
       "url": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-1_9",
       "source": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain-1_9",
       "status": ""
+    },
+    {
+      "name": "Crooked Antler",
+      "start": "2026-12-25T17:00",
+      "end": "2026-12-25T21:00",
+      "location": "The Steamboat Grand",
+      "url": "https://www.steamboat.com/things-to-do/events/crooked-antler-christmas-dinner",
+      "source": "https://www.steamboat.com/things-to-do/events/crooked-antler-christmas-dinner",
+      "status": ""
     }
   ],
   "https://discovervail.com/events/": [
@@ -1439,6 +1484,24 @@
       "location": "Frisco, CO",
       "url": "https://www.townoffrisco.com/event/festival-events/spontaneous-combustion-bonfire-fireworks/frisco-christmas-tree-drop-off/",
       "source": "https://www.townoffrisco.com/event/festival-events/spontaneous-combustion-bonfire-fireworks/frisco-christmas-tree-drop-off/",
+      "status": ""
+    },
+    {
+      "name": "Bubble Gum Ski Race - Nordic",
+      "start": "2027-02-10",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/frisco-adventure-park-events/bubble-gum-ski-race-series/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "Bubble Gum Ski Race - Obstacle Course",
+      "start": "2027-03-10",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/frisco-adventure-park-events/bubble-gum-ski-race-series/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
       "status": ""
     }
   ]
