@@ -1,15 +1,6 @@
 {
   "https://warrenstation.com/": [
     {
-      "name": "Mystic Solstice",
-      "start": "2026-12-19T15:00:00-07:00",
-      "end": "2026-12-19T19:00:00-07:00",
-      "location": "Warren Station Center for the Arts, 164 Ida Belle Dr, Keystone, CO, 80435, United States",
-      "url": "https://warrenstation.com/event/mystic-solstice-2/",
-      "source": "https://warrenstation.com/",
-      "status": ""
-    },
-    {
       "name": "New Years Eve: Midnight in the Garden",
       "start": "2026-12-31T19:30:00-07:00",
       "end": "2027-01-01T00:15:00-07:00",
@@ -127,15 +118,6 @@
       "status": ""
     },
     {
-      "name": "Mystic Solstice",
-      "start": "2026-12-19T15:00:00-07:00",
-      "end": "2026-12-19T19:00:00-07:00",
-      "location": "Warren Station Center for the Arts, Keystone",
-      "url": "https://warrenstation.com/event/mystic-solstice-2/",
-      "source": "https://warrenstation.com/events/",
-      "status": "https://schema.org/EventScheduled"
-    },
-    {
       "name": "New Years Eve: Midnight in the Garden",
       "start": "2026-12-31T19:30:00-07:00",
       "end": "2027-01-01T00:15:00-07:00",
@@ -251,18 +233,18 @@
       "url": "https://warrenstation.com/event/keystone-mardi-gras-party-and-gumbo-cook-off-2027/",
       "source": "https://warrenstation.com/events/",
       "status": "https://schema.org/EventScheduled"
+    },
+    {
+      "name": "Winter Comedy Night: Chris Barnes",
+      "start": "2027-02-19T19:30:00-07:00",
+      "end": "2027-02-19T22:00:00-07:00",
+      "location": "Warren Station Center for the Arts, Keystone",
+      "url": "https://warrenstation.com/event/winter-comedy-night-3/",
+      "source": "https://warrenstation.com/events/",
+      "status": "https://schema.org/EventScheduled"
     }
   ],
   "https://10milemusic.com/": [
-    {
-      "name": "TRAFFIC JAMS - Road to Ullrgrass - Bluegrass & Craft Beer Tastings - Sunday Concert Series",
-      "start": "2026-12-20T13:00:00-07:00",
-      "end": "2026-12-20T20:00:00-07:00",
-      "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
-      "url": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-8/",
-      "source": "https://10milemusic.com/",
-      "status": ""
-    },
     {
       "name": "Shakedown Street - Tribute to the Grateful Dead",
       "start": "2026-12-26T19:30:00-07:00",
@@ -435,15 +417,6 @@
       "status": ""
     },
     {
-      "name": "TRAFFIC JAMS – Road to Ullrgrass – Bluegrass & Craft Beer Tastings – Sunday Concert Series",
-      "start": "2026-12-20T13:00:00-07:00",
-      "end": "2026-12-20T20:00:00-07:00",
-      "location": "10 Mile Music Hall, Frisco",
-      "url": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-8/",
-      "source": "https://10milemusic.com/show/traffic-jams-road-to-ullrgrass-bluegrass-craft-beer-tastings-sunday-concert-series-8/",
-      "status": "https://schema.org/EventScheduled"
-    },
-    {
       "name": "Shakedown Street – Tribute to the Grateful Dead",
       "start": "2026-12-26T19:30:00-07:00",
       "end": "2026-12-26T23:30:00-07:00",
@@ -593,7 +566,7 @@
       "end": "2027-02-21T20:00:00-07:00",
       "location": "10 Mile Music Hall, Frisco",
       "url": "https://10milemusic.com/show/traffic-jams-bluegrass-craft-beer-tastings-sunday-concert-series-3/",
-      "source": "https://10milemusic.com/shows/list/",
+      "source": "https://10milemusic.com/show/traffic-jams-bluegrass-craft-beer-tastings-sunday-concert-series-3/",
       "status": "https://schema.org/EventScheduled"
     },
     {
@@ -616,30 +589,12 @@
     },
     {
       "name": "LATIN PARTY w DJ Erick",
-      "start": "2026-12-19T22:00:00-07:00",
-      "end": "2026-12-20T01:30:00-07:00",
-      "location": "10 Mile Music Hall, Frisco",
-      "url": "https://10milemusic.com/show/latin-party-w-dj-erick-2/",
-      "source": "https://10milemusic.com/show/latin-party-w-dj-erick-2/",
-      "status": "https://schema.org/EventScheduled"
-    },
-    {
-      "name": "LATIN PARTY w DJ Erick",
       "start": "2026-12-25T22:00:00-07:00",
       "end": "2026-12-26T01:30:00-07:00",
       "location": "10 Mile Music Hall, Frisco",
       "url": "https://10milemusic.com/show/latin-party-w-dj-erick-3/",
       "source": "https://10milemusic.com/show/latin-party-w-dj-erick-3/",
       "status": "https://schema.org/EventScheduled"
-    },
-    {
-      "name": "LATIN PARTY w DJ Erick",
-      "start": "2026-12-19T22:00:00-07:00",
-      "end": "2026-12-20T01:30:00-07:00",
-      "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
-      "url": "https://10milemusic.com/show/latin-party-w-dj-erick-2/",
-      "source": "https://10milemusic.com/",
-      "status": ""
     },
     {
       "name": "LATIN PARTY w DJ Erick",
@@ -934,39 +889,12 @@
       "status": ""
     },
     {
-      "name": "Comedy on the Mountain",
-      "start": "2026-12-19T18:00",
-      "end": "2026-12-19T21:45",
-      "location": "Thunderhead Lodge, Steamboat Resort",
-      "url": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain",
-      "source": "https://www.steamboat.com/things-to-do/events/comedy-on-the-mountain",
-      "status": ""
-    },
-    {
       "name": "Splashdown Pond Skim",
       "start": "2027-04-11T13:00",
       "end": "2027-04-11T15:00",
       "location": "Stampede Run",
       "url": "https://www.steamboat.com/things-to-do/events/early-pond-skim-page",
       "source": "https://www.steamboat.com/things-to-do/events/early-pond-skim-page",
-      "status": ""
-    },
-    {
-      "name": "Holiday Drone Show",
-      "start": "2026-12-19T17:30",
-      "end": "2026-12-19T17:45",
-      "location": "Base of Steamboat Resort",
-      "url": "https://www.steamboat.com/things-to-do/events/holiday-drone-show",
-      "source": "https://www.steamboat.com/things-to-do/events/holiday-drone-show",
-      "status": ""
-    },
-    {
-      "name": "Holiday Skate Party",
-      "start": "2026-12-19T18:00",
-      "end": "2026-12-19T19:30",
-      "location": "Skeeter's Rink, Steamboat Square",
-      "url": "https://www.steamboat.com/things-to-do/events/holiday-skate-party",
-      "source": "https://www.steamboat.com/things-to-do/events/holiday-skate-party",
       "status": ""
     },
     {
@@ -1003,15 +931,6 @@
       "location": "Steamboat Resort - Bashor Bowl",
       "url": "https://www.steamboat.com/things-to-do/events/para-snowboard-world-cup",
       "source": "https://www.steamboat.com/things-to-do/events/para-snowboard-world-cup",
-      "status": ""
-    },
-    {
-      "name": "Santa Saddles Up",
-      "start": "2026-12-19T13:00",
-      "end": "2026-12-19T15:00",
-      "location": "Steamboat Stage",
-      "url": "https://www.steamboat.com/things-to-do/events/santa-saddles-up",
-      "source": "https://www.steamboat.com/things-to-do/events/santa-saddles-up",
       "status": ""
     },
     {
@@ -1186,15 +1105,6 @@
       "status": ""
     },
     {
-      "name": "2026 Murphy Roberts Holiday Classic",
-      "start": "2026-12-19T09:00",
-      "end": "2026-12-20T15:00",
-      "location": "All Out Ski Trail",
-      "url": "https://www.steamboat.com/things-to-do/events/2026-murphy-roberts-holiday-classic",
-      "source": "https://www.steamboat.com/things-to-do/events/2026-murphy-roberts-holiday-classic",
-      "status": ""
-    },
-    {
       "name": "Comedy on the Mountain",
       "start": "2027-01-09T18:00",
       "end": "2027-01-09T21:45",
@@ -1210,6 +1120,15 @@
       "location": "The Steamboat Grand",
       "url": "https://www.steamboat.com/things-to-do/events/crooked-antler-christmas-dinner",
       "source": "https://www.steamboat.com/things-to-do/events/crooked-antler-christmas-dinner",
+      "status": ""
+    },
+    {
+      "name": "MLK Weekend in the 'Boat",
+      "start": "2027-01-14T00:00",
+      "end": "2027-01-18T23:59",
+      "location": "",
+      "url": "https://www.steamboat.com/things-to-do/events/mlk-weekend-in-the-boat",
+      "source": "https://www.steamboat.com/things-to-do/events/mlk-weekend-in-the-boat",
       "status": ""
     }
   ],
@@ -1234,15 +1153,6 @@
     }
   ],
   "https://www.townoffrisco.com/": [
-    {
-      "name": "When",
-      "start": "2026-12-17",
-      "end": "2026-12-20",
-      "location": "Frisco, CO",
-      "url": "https://www.townoffrisco.com/event/copper-mountain-events/toyota-us-grand-prix/",
-      "source": "https://www.townoffrisco.com/event/copper-mountain-events/toyota-us-grand-prix/",
-      "status": ""
-    },
     {
       "name": "When",
       "start": "2026-12-24",
