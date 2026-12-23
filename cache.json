@@ -1150,6 +1150,24 @@
       "url": "https://discovervail.com/event/ian-asher-at-dobson/",
       "source": "https://discovervail.com/event/ian-asher-at-dobson/",
       "status": ""
+    },
+    {
+      "name": "February 6 - April 3, 2027",
+      "start": "2027-04-03",
+      "end": null,
+      "location": "Vail, CO",
+      "url": "https://discovervail.com/event/apres-on-the-plaza/",
+      "source": "https://discovervail.com/event/apres-on-the-plaza/",
+      "status": ""
+    },
+    {
+      "name": "March 31 - April 3, 2027",
+      "start": "2027-04-03",
+      "end": null,
+      "location": "Vail, CO",
+      "url": "https://discovervail.com/event/taste-of-vail/",
+      "source": "https://discovervail.com/event/taste-of-vail/",
+      "status": ""
     }
   ],
   "https://www.townoffrisco.com/": [
@@ -1384,6 +1402,24 @@
       "end": null,
       "location": "Frisco, CO",
       "url": "https://www.townoffrisco.com/event/frisco-adventure-park-events/bubble-gum-ski-race-series/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "50+ Winter Games Downhill/Alpine Ski Day",
+      "start": "2027-02-08",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/nordic-center-events/summit-seniors-winter-fun-day/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "50+ Winter Games Uphill and Ice Events",
+      "start": "2027-02-09",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/nordic-center-events/summit-seniors-winter-fun-day/",
       "source": "https://www.townoffrisco.com/event/athletic-events/",
       "status": ""
     }
