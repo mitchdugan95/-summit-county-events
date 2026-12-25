@@ -953,15 +953,6 @@
     },
     {
       "name": "Western BBQ - dinner, live music and line dancing",
-      "start": "2026-12-24T18:00",
-      "end": "2026-12-24T21:00",
-      "location": "Thunderhead Lodge",
-      "url": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-24",
-      "source": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-24",
-      "status": ""
-    },
-    {
-      "name": "Western BBQ - dinner, live music and line dancing",
       "start": "2026-12-25T18:00",
       "end": "2026-12-25T21:00",
       "location": "Thunderhead Lodge",
@@ -1171,15 +1162,6 @@
     }
   ],
   "https://www.townoffrisco.com/": [
-    {
-      "name": "When",
-      "start": "2026-12-24",
-      "end": null,
-      "location": "Frisco, CO",
-      "url": "https://www.townoffrisco.com/event/copper-mountain-events/holiday-celebration-at-copper-mountain-copy/",
-      "source": "https://www.townoffrisco.com/event/copper-mountain-events/holiday-celebration-at-copper-mountain-copy/",
-      "status": ""
-    },
     {
       "name": "When",
       "start": "2027-02-06",
