@@ -214,5 +214,50 @@
     "url": "https://bellyupaspen.com/events/zhu-6/",
     "source": "https://bellyupaspen.com/events/zhu-6/",
     "status": ""
+  },
+  {
+    "start": "2026-12-31T16:00:00",
+    "name": "Colorado Avalanche Winter Classic Viewing Party",
+    "location": "Dillon Amphitheater, Dillon, CO",
+    "url": "https://www.tixr.com/groups/dillonamp/events/nhl-winter-classic-viewing-party-211724",
+    "source": "https://www.avalanchetix.com/group-theme-nights",
+    "status": "",
+    "end": null
+  },
+  {
+    "start": "2027-07-24T19:00:00",
+    "name": "Rainbow Kitten Surprise with Mon Rovîa",
+    "location": "Dillon Amphitheater, Dillon, CO",
+    "url": "https://www.tixr.com/groups/dillonamp/events/rainbow-kitten-surprise-w-mon-rov-a-216921",
+    "source": "https://www.tixr.com/groups/dillonamp",
+    "status": "",
+    "end": null
+  },
+  {
+    "start": "2027-07-25T19:00:00",
+    "name": "Rainbow Kitten Surprise with Mon Rovîa",
+    "location": "Dillon Amphitheater, Dillon, CO",
+    "url": "https://www.tixr.com/groups/dillonamp/events/rainbow-kitten-surprise-w-mon-rov-a-217327",
+    "source": "https://www.tixr.com/groups/dillonamp",
+    "status": "",
+    "end": null
+  },
+  {
+    "start": "2027-08-15T19:00:00",
+    "name": "King Gizzard & The Lizard Wizard",
+    "location": "Dillon Amphitheater, Dillon, CO",
+    "url": "https://www.tixr.com/groups/dillonamp/events/king-gizzard-the-lizard-wizard-214197",
+    "source": "https://www.tixr.com/groups/dillonamp",
+    "status": "",
+    "end": null
+  },
+  {
+    "start": "2027-09-06T19:00:00",
+    "name": "Jason Isbell and the 400 Unit & Drive-By Truckers",
+    "location": "Dillon Amphitheater, Dillon, CO",
+    "url": "https://www.tixr.com/groups/dillonamp/events/jason-isbell-and-the-400-unit-drive-by-truckers-213683",
+    "source": "https://www.tixr.com/groups/dillonamp",
+    "status": "",
+    "end": null
   }
 ]
