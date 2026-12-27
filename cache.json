@@ -246,15 +246,6 @@
   ],
   "https://10milemusic.com/": [
     {
-      "name": "Shakedown Street - Tribute to the Grateful Dead",
-      "start": "2026-12-26T19:30:00-07:00",
-      "end": "2026-12-26T23:30:00-07:00",
-      "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
-      "url": "https://10milemusic.com/show/shakedown-street-tribute-to-the-grateful-dead/",
-      "source": "https://10milemusic.com/",
-      "status": ""
-    },
-    {
       "name": "TRAFFIC JAMS - Road to Ullrgrass - Bluegrass & Craft Beer Tastings - Sunday Concert Series",
       "start": "2026-12-27T13:00:00-07:00",
       "end": "2026-12-27T20:00:00-07:00",
@@ -417,15 +408,6 @@
       "status": ""
     },
     {
-      "name": "Shakedown Street – Tribute to the Grateful Dead",
-      "start": "2026-12-26T19:30:00-07:00",
-      "end": "2026-12-26T23:30:00-07:00",
-      "location": "10 Mile Music Hall, Frisco",
-      "url": "https://10milemusic.com/show/shakedown-street-tribute-to-the-grateful-dead/",
-      "source": "https://10milemusic.com/show/shakedown-street-tribute-to-the-grateful-dead/",
-      "status": "https://schema.org/EventScheduled"
-    },
-    {
       "name": "TRAFFIC JAMS – Road to Ullrgrass – Bluegrass & Craft Beer Tastings – Sunday Concert Series",
       "start": "2026-12-27T13:00:00-07:00",
       "end": "2026-12-27T20:00:00-07:00",
@@ -586,24 +568,6 @@
       "url": "https://10milemusic.com/show/keller-williams/",
       "source": "https://10milemusic.com/shows/list/",
       "status": "https://schema.org/EventScheduled"
-    },
-    {
-      "name": "LATIN PARTY w DJ Erick",
-      "start": "2026-12-25T22:00:00-07:00",
-      "end": "2026-12-26T01:30:00-07:00",
-      "location": "10 Mile Music Hall, Frisco",
-      "url": "https://10milemusic.com/show/latin-party-w-dj-erick-3/",
-      "source": "https://10milemusic.com/show/latin-party-w-dj-erick-3/",
-      "status": "https://schema.org/EventScheduled"
-    },
-    {
-      "name": "LATIN PARTY w DJ Erick",
-      "start": "2026-12-25T22:00:00-07:00",
-      "end": "2026-12-26T01:30:00-07:00",
-      "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
-      "url": "https://10milemusic.com/show/latin-party-w-dj-erick-3/",
-      "source": "https://10milemusic.com/",
-      "status": ""
     },
     {
       "name": "Moonstone Quill @ The TRAFFIC JAM – Road to Ullrgrass – Bluegrass & Craft Beer Tastings",
@@ -838,6 +802,24 @@
       "url": "https://10milemusic.com/show/late-night-radio/",
       "source": "https://10milemusic.com/",
       "status": ""
+    },
+    {
+      "name": "Santana & the Grateful Dead – performed by Santa Rios & Uptown Toodeloo",
+      "start": "2027-01-08T19:30:00-07:00",
+      "end": "2027-01-08T23:00:00-07:00",
+      "location": "10 Mile Music Hall, Frisco",
+      "url": "https://10milemusic.com/show/santa-rios-uptown-toodeloo/",
+      "source": "https://10milemusic.com/show/santa-rios-uptown-toodeloo/",
+      "status": "https://schema.org/EventScheduled"
+    },
+    {
+      "name": "Santana & the Grateful Dead - performed by Santa Rios & Uptown Toodeloo",
+      "start": "2027-01-08T19:30:00-07:00",
+      "end": "2027-01-08T23:00:00-07:00",
+      "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
+      "url": "https://10milemusic.com/show/santa-rios-uptown-toodeloo/",
+      "source": "https://10milemusic.com/",
+      "status": ""
     }
   ],
   "https://gobreck.com/special-events/": [
@@ -949,15 +931,6 @@
       "location": "Upper Knoll",
       "url": "https://www.steamboat.com/things-to-do/events/winterwondergrass",
       "source": "https://www.steamboat.com/things-to-do/events/winterwondergrass",
-      "status": ""
-    },
-    {
-      "name": "Western BBQ - dinner, live music and line dancing",
-      "start": "2026-12-26T18:00",
-      "end": "2026-12-26T21:00",
-      "location": "Thunderhead Lodge",
-      "url": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-26",
-      "source": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-26",
       "status": ""
     },
     {
