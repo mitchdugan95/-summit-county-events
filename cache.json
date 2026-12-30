@@ -802,6 +802,24 @@
       "url": "https://10milemusic.com/show/late-night-radio/",
       "source": "https://10milemusic.com/",
       "status": ""
+    },
+    {
+      "name": "Latin Party w/ DJ Bella B",
+      "start": "2027-01-02T19:00:00-07:00",
+      "end": "2027-01-02T22:30:00-07:00",
+      "location": "10 Mile Music Hall, Frisco",
+      "url": "https://10milemusic.com/show/latin-party-w-dj-erick-4/",
+      "source": "https://10milemusic.com/show/latin-party-w-dj-erick-4/",
+      "status": "https://schema.org/EventScheduled"
+    },
+    {
+      "name": "Latin Party w/ DJ Bella B",
+      "start": "2027-01-02T19:00:00-07:00",
+      "end": "2027-01-02T22:30:00-07:00",
+      "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
+      "url": "https://10milemusic.com/show/latin-party-w-dj-erick-4/",
+      "source": "https://10milemusic.com/",
+      "status": ""
     }
   ],
   "https://gobreck.com/special-events/": [
