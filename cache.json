@@ -246,15 +246,6 @@
   ],
   "https://10milemusic.com/": [
     {
-      "name": "BoomBox",
-      "start": "2026-12-30T20:00:00-07:00",
-      "end": "2026-12-30T23:30:00-07:00",
-      "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
-      "url": "https://10milemusic.com/show/boombox/",
-      "source": "https://10milemusic.com/",
-      "status": ""
-    },
-    {
       "name": "Late Night Radio",
       "start": "2026-12-31T20:00:00-07:00",
       "end": "2026-12-31T23:30:00-07:00",
@@ -399,15 +390,6 @@
       "status": ""
     },
     {
-      "name": "BoomBox",
-      "start": "2026-12-30T20:00:00-07:00",
-      "end": "2026-12-30T23:30:00-07:00",
-      "location": "10 Mile Music Hall, Frisco",
-      "url": "https://10milemusic.com/show/boombox/",
-      "source": "https://10milemusic.com/show/boombox/",
-      "status": "https://schema.org/EventScheduled"
-    },
-    {
       "name": "Late Night Radio",
       "start": "2026-12-31T20:00:00-07:00",
       "end": "2026-12-31T23:30:00-07:00",
@@ -548,7 +530,7 @@
       "end": "2027-03-19T23:30:00-06:00",
       "location": "10 Mile Music Hall, Frisco",
       "url": "https://10milemusic.com/show/keller-williams/",
-      "source": "https://10milemusic.com/shows/list/",
+      "source": "https://10milemusic.com/show/keller-williams/",
       "status": "https://schema.org/EventScheduled"
     },
     {
@@ -934,15 +916,6 @@
       "status": ""
     },
     {
-      "name": "Western BBQ - dinner, live music and line dancing",
-      "start": "2026-12-29T18:00",
-      "end": "2026-12-29T21:00",
-      "location": "Thunderhead Lodge",
-      "url": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-29",
-      "source": "https://www.steamboat.com/things-to-do/events/western-bbq-dec-29",
-      "status": ""
-    },
-    {
       "name": "Comedy on the Mountain",
       "start": "2027-01-16T18:00",
       "end": "2027-01-16T21:45",
@@ -1057,6 +1030,33 @@
       "location": "",
       "url": "https://www.steamboat.com/things-to-do/events/mlk-weekend-in-the-boat",
       "source": "https://www.steamboat.com/things-to-do/events/mlk-weekend-in-the-boat",
+      "status": ""
+    },
+    {
+      "name": "Demo with a Pro",
+      "start": "2027-02-20T13:00",
+      "end": "2027-02-20T15:00",
+      "location": "Steamboat Sports Sheraton",
+      "url": "https://www.steamboat.com/things-to-do/events/demo-with-a-pro",
+      "source": "https://www.steamboat.com/things-to-do/events/demo-with-a-pro",
+      "status": ""
+    },
+    {
+      "name": "Explore the Boat",
+      "start": "2027-01-23T13:00",
+      "end": "2027-01-23T15:00",
+      "location": "Steamboat Sports Sheraton",
+      "url": "https://www.steamboat.com/things-to-do/events/explore-the-boat-jan-23",
+      "source": "https://www.steamboat.com/things-to-do/events/explore-the-boat-jan-23",
+      "status": ""
+    },
+    {
+      "name": "Explore the Boat",
+      "start": "2027-03-20T13:00",
+      "end": "2027-03-20T15:00",
+      "location": "Steamboat Sports Sheraton",
+      "url": "https://www.steamboat.com/things-to-do/events/explore-the-boat-mar-20",
+      "source": "https://www.steamboat.com/things-to-do/events/explore-the-boat-mar-20",
       "status": ""
     }
   ],
@@ -1344,6 +1344,24 @@
     },
     {
       "name": "50+ Winter Games Uphill and Ice Events",
+      "start": "2027-02-09",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/nordic-center-events/summit-seniors-winter-fun-day/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "50+ Winter Games Downhill/Alpine Ski/Ice Events",
+      "start": "2027-02-08",
+      "end": null,
+      "location": "Frisco, CO",
+      "url": "https://www.townoffrisco.com/event/nordic-center-events/summit-seniors-winter-fun-day/",
+      "source": "https://www.townoffrisco.com/event/athletic-events/",
+      "status": ""
+    },
+    {
+      "name": "50+ Winter Games Nordic & Snowshoe Events",
       "start": "2027-02-09",
       "end": null,
       "location": "Frisco, CO",
