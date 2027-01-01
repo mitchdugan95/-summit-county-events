@@ -242,18 +242,18 @@
       "url": "https://warrenstation.com/event/winter-comedy-night-3/",
       "source": "https://warrenstation.com/events/",
       "status": "https://schema.org/EventScheduled"
+    },
+    {
+      "name": "Parton Me: A Dolly Parton Tribute Concert",
+      "start": "2027-03-06T18:30:00-07:00",
+      "end": "2027-03-06T21:00:00-07:00",
+      "location": "Warren Station Center for the Arts, Keystone",
+      "url": "https://warrenstation.com/event/parton-me-a-dolly-parton-tribute-concert/",
+      "source": "https://warrenstation.com/events/",
+      "status": "https://schema.org/EventScheduled"
     }
   ],
   "https://10milemusic.com/": [
-    {
-      "name": "Late Night Radio",
-      "start": "2026-12-31T20:00:00-07:00",
-      "end": "2026-12-31T23:30:00-07:00",
-      "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
-      "url": "https://10milemusic.com/show/late-night-radio/",
-      "source": "https://10milemusic.com/",
-      "status": ""
-    },
     {
       "name": "TRAFFIC JAMS - Road to Ullrgrass - Bluegrass & Craft Beer Tastings - Sunday Concert Series",
       "start": "2027-01-03T13:00:00-07:00",
@@ -388,15 +388,6 @@
       "url": "https://10milemusic.com/show/keller-williams/",
       "source": "https://10milemusic.com/",
       "status": ""
-    },
-    {
-      "name": "Late Night Radio",
-      "start": "2026-12-31T20:00:00-07:00",
-      "end": "2026-12-31T23:30:00-07:00",
-      "location": "10 Mile Music Hall, Frisco",
-      "url": "https://10milemusic.com/show/late-night-radio/",
-      "source": "https://10milemusic.com/show/late-night-radio/",
-      "status": "https://schema.org/EventScheduled"
     },
     {
       "name": "TRAFFIC JAMS – Road to Ullrgrass – Bluegrass & Craft Beer Tastings – Sunday Concert Series",
@@ -710,7 +701,7 @@
       "end": "2027-03-27T23:30:00-06:00",
       "location": "10 Mile Music Hall, Frisco",
       "url": "https://10milemusic.com/show/lay-street-unit-with-shelby-means-joel-timmons/",
-      "source": "https://10milemusic.com/shows/list/",
+      "source": "https://10milemusic.com/show/lay-street-unit-with-shelby-means-joel-timmons/",
       "status": "https://schema.org/EventScheduled"
     },
     {
@@ -732,24 +723,6 @@
       "status": ""
     },
     {
-      "name": "Late Night Radio with Lowcation",
-      "start": "2026-12-31T20:00:00-07:00",
-      "end": "2026-12-31T23:30:00-07:00",
-      "location": "10 Mile Music Hall, Frisco",
-      "url": "https://10milemusic.com/show/late-night-radio/",
-      "source": "https://10milemusic.com/show/late-night-radio/",
-      "status": "https://schema.org/EventScheduled"
-    },
-    {
-      "name": "Late Night Radio with Lowcation",
-      "start": "2026-12-31T20:00:00-07:00",
-      "end": "2026-12-31T23:30:00-07:00",
-      "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
-      "url": "https://10milemusic.com/show/late-night-radio/",
-      "source": "https://10milemusic.com/",
-      "status": ""
-    },
-    {
       "name": "Santana & the Grateful Dead – performed by Santa Rios & Uptown Toodeloo",
       "start": "2027-01-08T19:30:00-07:00",
       "end": "2027-01-08T23:00:00-07:00",
@@ -764,24 +737,6 @@
       "end": "2027-01-08T23:00:00-07:00",
       "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
       "url": "https://10milemusic.com/show/santa-rios-uptown-toodeloo/",
-      "source": "https://10milemusic.com/",
-      "status": ""
-    },
-    {
-      "name": "Late Night Radio with Lowcation, Lotuz",
-      "start": "2026-12-31T20:00:00-07:00",
-      "end": "2026-12-31T23:30:00-07:00",
-      "location": "10 Mile Music Hall, Frisco",
-      "url": "https://10milemusic.com/show/late-night-radio/",
-      "source": "https://10milemusic.com/show/late-night-radio/",
-      "status": "https://schema.org/EventScheduled"
-    },
-    {
-      "name": "Late Night Radio with Lowcation, Lotuz",
-      "start": "2026-12-31T20:00:00-07:00",
-      "end": "2026-12-31T23:30:00-07:00",
-      "location": "10 Mile Music Hall, 710 Main St, Frisco, CO, United States",
-      "url": "https://10milemusic.com/show/late-night-radio/",
       "source": "https://10milemusic.com/",
       "status": ""
     },
@@ -805,15 +760,6 @@
     }
   ],
   "https://gobreck.com/special-events/": [
-    {
-      "name": "New Year's Eve in Breckenridge",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "location": "Breckenridge, Breckenridge",
-      "url": "https://gobreck.com/event/new-years-eve-in-breckenridge/",
-      "source": "https://gobreck.com/event/new-years-eve-in-breckenridge/",
-      "status": "https://schema.org/EventScheduled"
-    },
     {
       "name": "International Snow Sculpture Championships",
       "start": "2027-01-23",
@@ -877,15 +823,6 @@
       "location": "Thunderhead Lodge",
       "url": "https://www.steamboat.com/things-to-do/events/new-years-eve-at-thunderhead",
       "source": "https://www.steamboat.com/things-to-do/events/new-years-eve-at-thunderhead",
-      "status": ""
-    },
-    {
-      "name": "New Year's Eve Light Up Snow Cat Parade and Fireworks",
-      "start": "2026-12-31T17:00",
-      "end": "2026-12-31T18:00",
-      "location": "Steamboat Resort",
-      "url": "https://www.steamboat.com/things-to-do/events/new-years-eve-fireworks-and-light-up-snow-cat-parade",
-      "source": "https://www.steamboat.com/things-to-do/events/new-years-eve-fireworks-and-light-up-snow-cat-parade",
       "status": ""
     },
     {
@@ -1096,15 +1033,6 @@
       "url": "https://discovervail.com/event/taste-of-vail/",
       "source": "https://discovervail.com/event/taste-of-vail/",
       "status": ""
-    },
-    {
-      "name": "Event Details",
-      "start": "2026-12-31",
-      "end": null,
-      "location": "Vail, CO",
-      "url": "https://discovervail.com/event/louis-the-child-at-dobson/",
-      "source": "https://discovervail.com/event/louis-the-child-at-dobson/",
-      "status": ""
     }
   ],
   "https://www.townoffrisco.com/": [
@@ -1295,15 +1223,6 @@
       "location": "Frisco, CO",
       "url": "https://www.townoffrisco.com/event/athletic-events/run-the-rockies-road-10k-half-marathon/",
       "source": "https://www.townoffrisco.com/event/athletic-events/",
-      "status": ""
-    },
-    {
-      "name": "When",
-      "start": "2026-12-31",
-      "end": null,
-      "location": "Frisco, CO",
-      "url": "https://www.townoffrisco.com/event/copper-mountain-events/new-years-eve-at-copper-mountain/",
-      "source": "https://www.townoffrisco.com/event/copper-mountain-events/new-years-eve-at-copper-mountain/",
       "status": ""
     },
     {
